@@ -82,16 +82,19 @@
    "fl": 1
   },
   "100주년 기념관": {
-   "en": "Centennial Hall"
+   "en": "Centennial Hall",
+   "fl": 8
   },
   "음악관": {
    "en": "Music Hall"
   },
   "시대융합관": {
-   "en": "Sidae Convergence Hall"
+   "en": "Sidae Convergence Hall",
+   "fl": 5
   },
   "과학기술관": {
-   "en": "Science and Technology Hall"
+   "en": "Science and Technology Hall",
+   "fl": 5
   },
   "미디어관": {
    "en": "Media Hall"
@@ -116,6 +119,15 @@
   },
   "중앙도서관": {
    "en": "Central Library"
+  },
+  "미래관": {
+   "fl": 8
+  },
+  "21세기관": {
+   "fl": 6
+  },
+  "자연과학관": {
+   "fl": 5
   }
  }
 }
