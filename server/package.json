@@ -1,0 +1,7 @@
+{
+  "name": "uos-world",
+  "private": true,
+  "type": "module",
+  "scripts": { "start": "node node.js", "test": "node room.test.js" },
+  "dependencies": { "ws": "^8.18.0" }
+}

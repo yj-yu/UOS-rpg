@@ -49,3 +49,8 @@ html,body{margin:0;height:100%;overflow:hidden;background:#cfe3f5;font-family:"P
 #card .fp button{margin-top:6px;padding:5px 12px;background:#c47f12}
 #card .food .note{font-size:12px;color:var(--muted)}
 #card .food a{color:var(--uos2)}
+#card .netname{display:flex;flex-direction:column;gap:4px;font-size:12px;color:var(--muted);margin:6px 0}
+#card .netname input{font:inherit;font-size:15px;padding:8px 10px;border:1px solid #cfd6e2;border-radius:8px;color:var(--ink);-webkit-user-select:text;user-select:text}
+#card .emos{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+#card .emos .emo{background:#eef4fc;color:var(--ink);font-size:20px;padding:6px 10px}
+#card .note{font-size:12px;color:var(--muted);margin-top:6px}

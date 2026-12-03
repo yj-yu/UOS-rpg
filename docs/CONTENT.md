@@ -12,3 +12,5 @@
 | 100주년기념관 2018년, 슬로건 'U, Our Star'(2019) | 대학저널 https://dhnews.co.kr/news/view/179519213490280 , 영어 위키백과 University of Seoul |
 | 교훈 진리, 창조, 봉사 | 영어 위키백과 University of Seoul |
 | 하늘못, 배봉산보루, 운동장 트랙, 정문 근처 버스정류장 | OpenStreetMap(지도 이름) |
+| 학식 위치와 운영 시간(학생회관 1층, 2층 아느칸, 자연과학관 1층, 대학본부) | creatrip 방문기(2023년 9월) https://creatrip.com/blog/14090 , 실제 식단은 학교 식단표 링크로 안내 |
+| 층수 최소값 | 학교 강의실 사용 안내의 학과 사무실 층 https://www.uos.ac.kr/kor/html/life/facility/booking-guide/booking-guide.do , 시대융합관 지상 5층 https://vmspace.com/project/project_view.html?base_seq=MzE3Mw== |

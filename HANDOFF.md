@@ -11,13 +11,18 @@
 ## 파일
 | 파일 | 내용 |
 | --- | --- |
-| `index.html` | 껍데기. 스크립트 순서: three, config, i18n, world, player, rpg, ui, roles, main |
+| `index.html` | 껍데기. 스크립트 순서: three, config, i18n, world, player, rpg, ui, roles, landmarks, food, npc, net, main |
 | `world.js` | `KRPG.buildWorld(D)`: 렌더러, 지형, 바닥 캔버스, 건물(벽 메시 1 + 지붕 메시 1), 나무, 빛, 건물 찾기 격자 |
 | `player.js` | 캐릭터, 입력, 충돌, 카메라, 위치 저장 `uos.pos`, 이벤트 버스 `KRPG.on/emit` |
 | `rpg.js` | XP, 레벨, 칭호, 퀘스트(건물 이름으로 묶음), 방문 처리. 저장 `uos.rpg.v1` |
 | `ui.js` | HUD, 퀘스트 칸, 미니맵, 알림, 건물 카드, 도움말 |
 | `roles.js` | 역할 고르기(⇄), 역할별 이야기 길(건물은 E로, 명소는 다가가면 도착), 명소 발견(+15 XP), 미니맵 목적지 별. 저장 `uos.role.v1` |
 | `content/roles.json` | 역할과 명소 자료(ko + en). 명소 좌표는 campus.json에서 이름으로 찾고(하늘못, 트랙), 배봉산 정상은 고도 격자 최고점 |
+| `landmarks.js` + `content/landmarks.json` | 1937년 벽돌 세 동의 박공지붕(사각형은 OSM 좌표에서 손으로 뽑음), 정문 기둥과 이름판, 하늘못 수면. 그리기 호출 3번 |
+| `food.js` + `content/food.json` | 학식. 학생회관(1층 학생식당, 2층 아느칸), 자연과학관, 대학본부 카드에 예시 메뉴와 학교 식단표 링크, 먹기(3분 `K.speedMul` 1.2, 하루 한 번 XP). 위치, 시간은 2023년 공개 방문기 기준. 저장 `uos.food.v1` |
+| `npc.js` + `content/npcs.json` | 보행로를 걷는 지어낸 사람 14~26명(InstancedMesh 2개), E로 대화. 먼 사람은 16프레임에 한 번 계산 |
+| `net.js` | 함께 걷기. 👥 단추, 이름(12자), 이모트만(채팅 없음), 가까운 10~24명만 그림. 서버 주소 `config.js`의 `UOS_SERVER` 또는 `?server=`, `?server=off`로 끔 |
+| `server/` | 멀티플레이 서버. `room.js`(채널 30명, AOI 220m, 200ms 묶음, 위치 초당 5번 제한), `worker.js`(Cloudflare Durable Object, 휴면), `node.js`(로컬, 게임 파일도 제공), `room.test.js` |
 | `content/facts.json` | 학교 이야기(출처 있는 사실)와 건물 종류별 장면 |
 | `campus.json` | 지도 자료(tools/build_campus.py 생성물, 손으로 고치지 않음) |
 | `tools/site.json` | 학교 설정: 원점(127.0588E, 37.5838N), 범위, 캠퍼스 경계 OSM way 1012785889, 건물 종류 정규식 `kinds`, 이름별 손질 `overrides`(층, 높이, 색, 영어 이름) |
@@ -26,11 +31,15 @@
 
 ## 지도 메모
 - OSM에 시립대 건물 번호가 없어서 `d`는 비어 있다. 퀘스트와 저장은 이름 또는 `osm` id를 쓴다.
-- OSM에 층수가 거의 없어 대부분 기본값 4층. 확실한 것만 `overrides`에 넣었다(문화재 세 동은 단층). 실제 층수를 확인하면 `site.json`에 더하고 `python3 tools/build_campus.py`.
+- OSM에 층수가 거의 없어 대부분 기본값 4층. 확인한 것만 `overrides`에 넣었다: 문화재 세 동은 단층, 시대융합관 지상 5층(SPACE 2024), 미래관 8, 21세기관 6, 100주년기념관 8, 자연과학관 5, 과학기술관 5, 건설공학관 8은 학교 강의실 사용 안내의 학과 사무실 층으로 본 최소값. 실제 층수를 확인하면 `site.json`에 더하고 `python3 tools/build_campus.py`.
 - 이름 없는 캠퍼스 건물이 몇 채 있다(OSM에서 이름 붙이기 전).
 
+## 멀티플레이 배포
+- 서버는 Cloudflare Workers의 "Import a repository"로 이 저장소를 고르고 루트 디렉터리를 `server`로 하면 `wrangler.toml`대로 `uos-world` 워커가 생긴다. `config.js`에는 관악과 같은 계정 하위 도메인을 가정한 `wss://uos-world.youngjae4yu.workers.dev/ws`를 넣어 두었다. 주소가 다르면 저장소 Actions 변수 `UOS_SERVER`를 넣고 Pages를 다시 배포한다.
+- 로컬: `npm ci --prefix server && npm start --prefix server` → `http://localhost:8788/?server=ws://localhost:8788/ws`. 검사: `node tests/multiplayer.js /tmp/out`(두 창), `npm test --prefix server`.
+
 ## 다음 할 일
-1. 그래픽: 경농관, 자작마루 전용 모델(빨간 벽돌, 목조 트러스 지붕), 정문, 하늘못 물, 배봉산 데크길, 하늘과 해 위치(서울 37.58N)
-2. 식당 메뉴, 셔틀, 수업 시간표(공개 자료만)
-3. 관악 RPG의 NPC, 멀티플레이(server/, net.js), PWA, 첫 화면 용량 검사 옮기기
+1. 그래픽: 벽돌 세 동의 창 모양과 벽돌 질감, 배봉산 데크길, 하늘과 해 위치(서울 37.58N)
+2. 셔틀, 수업 시간표(공개 자료만), 실제 식단 연동(학교 식단표는 CORS 때문에 서버에서 받아 와야 함)
+3. 관악 RPG의 PWA, 첫 화면 용량 검사, NPC 마음(npc-mind) 옮기기
 4. 역할별 두 번째 이야기(시험 기간, 축제, 졸업식)

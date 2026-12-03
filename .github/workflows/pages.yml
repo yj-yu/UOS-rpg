@@ -19,7 +19,11 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Leave dev files out of the site
-        run: rm -rf .github tests tools docs data HANDOFF.md CLAUDE.md
+        run: rm -rf .github tests tools docs data server HANDOFF.md CLAUDE.md
+      - name: Point the game at the multiplayer server (repository variable UOS_SERVER)
+        if: ${{ vars.UOS_SERVER != '' }}
+        run: |
+          echo 'window.UOS_SERVER = window.UOS_SERVER || "${{ vars.UOS_SERVER }}";' > config.js
       - name: Stamp file versions so browsers drop stale cached scripts
         run: |
           V=${GITHUB_SHA::8}
