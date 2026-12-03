@@ -4,7 +4,7 @@
 (function () {
   "use strict";
   var q = new URLSearchParams(location.search).get("lang");
-  var saved = null; try { saved = localStorage.getItem("uos.lang"); } catch (e) {}
+  var saved = null; try { saved = localStorage.getItem(window.SCHOOL.id + ".lang"); } catch (e) {}
   var lang = q || saved || "ko";
   function L(ko, en) { return lang === "en" && en ? en : ko; }
   function data(o) {
@@ -17,7 +17,7 @@
     else if (e && typeof e === "object") for (var k2 in e) r[k2] = e[k2];
     return r;
   }
-  function set(l) { try { localStorage.setItem("uos.lang", l); } catch (e) {} location.reload(); }
+  function set(l) { try { localStorage.setItem(window.SCHOOL.id + ".lang", l); } catch (e) {} location.reload(); }
   window.I18N = { lang: lang, L: L, data: data, set: set };
   document.documentElement.lang = lang;
 })();

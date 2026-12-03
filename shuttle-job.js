@@ -31,7 +31,7 @@
         c.strokeStyle="#e9f3eb"; c.lineWidth=4; c.strokeRect(left+5,top+5,w-10,h-10);
         c.fillStyle="white"; c.textAlign="center"; c.textBaseline="middle";
         c.font="bold 30px system-ui,sans-serif";
-        c.fillText("UOS SHUTTLE   "+String(i+1).padStart(2,"0"),left+w/2,top+43);
+        c.fillText(window.SCHOOL.short[1].toUpperCase()+" SHUTTLE   "+String(i+1).padStart(2,"0"),left+w/2,top+43);
         let size=53;
         do { c.font="bold "+size--+"px system-ui,sans-serif"; } while(c.measureText(label).width>w-24);
         c.fillText(label,left+w/2,top+105);
@@ -222,7 +222,7 @@
     }
     function prompt() {
       if(service())return L("승하차 중","Doors open");
-      if(phase==="idle" && nearDesk())return L("시립대 셔틀 운전 알바 시작","Start campus shuttle shift");
+      if(phase==="idle" && nearDesk())return L(window.SCHOOL.short[0]+" 셔틀 운전 알바 시작","Start campus shuttle shift");
       if(!bus || V.active!==bus || Math.abs(bus.speed)>.35 || bus.impact)return null;
       if(phase==="pickup" && atStop())return L("승차 문 열기","Open doors to board");
       if(phase==="driving" && checkpoint===leg().points.length-1 && atStop())return L("승하차 문 열기","Open doors at this stop");
@@ -247,7 +247,7 @@
       if(phase==="finished" && finishedFor>8)return null;
       if(phase==="idle") {
         if(V.active || V.transition)return null;
-        return [L("시립대 셔틀 운전 알바","Campus shuttle shift"),name(home)+"  "+Math.round(dist(P.pos,home))+" m"];
+        return [L(window.SCHOOL.short[0]+" 셔틀 운전 알바","Campus shuttle shift"),name(home)+"  "+Math.round(dist(P.pos,home))+" m"];
       }
       if(phase==="dispatching")return [L("셔틀 배차 대기","Awaiting shuttle"),L("정류장이 비면 근무 셔틀이 배차됩니다.","Your shuttle will be assigned when the bay clears.")];
       if(phase==="assigned")return [L("운전석에 탑승하세요","Take the driver's seat"),L("배차된 셔틀 앞문","Assigned shuttle door")+"  "+Math.round(dist(P.pos,outsideDoor()))+" m"];

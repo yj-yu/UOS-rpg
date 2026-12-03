@@ -1,7 +1,7 @@
 // 테스트 실행기: 이 폴더를 작은 서버로 띄우고 Playwright로 테스트 파일을 돌린다.
 // node tests/run.js tests/boot.js <출력폴더>
 const http = require("http"), fs = require("fs"), path = require("path");
-const ROOT = path.resolve(__dirname, ".."), [, , testFile, outDir = "/tmp/uos-test"] = process.argv;
+const ROOT = path.resolve(__dirname, ".."), [, , testFile, outDir = "/tmp/rpg-test"] = process.argv;
 const TYPES = { ".html": "text/html", ".js": "text/javascript", ".json": "application/json", ".css": "text/css", ".png": "image/png", ".jpg": "image/jpeg", ".glb": "model/gltf-binary" };
 const srv = http.createServer((q, s) => {
   const f = path.join(ROOT, decodeURIComponent(q.url.split("?")[0]).replace(/\/$/, "/index.html"));

@@ -7,6 +7,10 @@
 <meta name="description" content="서울시립대학교 전농동 캠퍼스를 걸어 다니는 3D 캠퍼스 RPG (비공식 팬 프로젝트)">
 <link rel="preload" href="campus.json" as="fetch" crossorigin="anonymous">
 <link rel="stylesheet" href="ui.css">
+<link rel="stylesheet" href="gwanak-menus.css">
+<link rel="stylesheet" href="gwanak-hud.css">
+<link rel="stylesheet" href="gwanak-quest-tracker.css">
+<link rel="stylesheet" href="gwanak-theme.css">
 </head>
 <body>
 <canvas id="view"></canvas>
@@ -55,12 +59,13 @@
 <div id="attr">© OpenStreetMap contributors</div>
 <script src="three.min.js"></script>
 <script src="config.js"></script>
+<script src="school.js"></script>
 <script src="i18n.js"></script>
 <script src="loading.js"></script>
 <script src="world.js"></script>
 <script src="campus-perf.js"></script>
-<script src="uos-gta.js"></script>
-<script src="uos-traffic.js"></script>
+<script src="campus-traffic.js"></script>
+<script src="school-routes.js"></script>
 <script src="player.js"></script>
 <script src="combat.js"></script>
 <script src="fleet-specs.js"></script>
@@ -73,14 +78,16 @@
 <script src="vehicles.js"></script>
 <script src="wanted.js"></script>
 <script src="shuttle-job.js"></script>
+<script src="net.js"></script>
+<script src="campus-session.js"></script>
+<script src="multiplayer-menu.js"></script>
 <script src="rpg.js"></script>
 <script src="ui.js"></script>
 <script src="roles.js"></script>
-<script src="landmarks.js"></script>
-<script src="food.js"></script>
-<script src="npc.js"></script>
-<script src="net.js"></script>
 <script src="campus-clock.js"></script>
+<script src="gwanak-panels.js"></script>
+<script src="campus-events.js"></script>
+<script src="gwanak-ui-adapter.js"></script>
 <script src="campus-audio.js"></script>
 <script src="campus-critters.js"></script>
 <script src="campus-daily.js"></script>
@@ -94,6 +101,9 @@
 <script src="campus-travel.js"></script>
 <script src="campus-chat.js"></script>
 <script src="campus-landmarks.js"></script>
+<script src="landmarks.js"></script>
+<script src="food.js"></script>
+<script src="npc.js"></script>
 <script src="main.js"></script>
 </body>
 </html>

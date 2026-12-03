@@ -9,6 +9,7 @@
 - 여러 세션이 같이 push할 수 있다. push 전에 `git pull --rebase`.
 
 ## 구조
+- 엔진(학교 데이터가 아닌 .js, .css, `tests/`, `server/`)은 31개 학교 저장소가 똑같고 원본은 `yj-yu/univ-rpg-template`이다. 시립대에만 있는 것은 `school.js`, `content/*.json`, `campus.json`, `campus-traffic.js`, 학교 전용 모듈 `food.js`, `npc.js`, `landmarks.js`, 문서뿐이다. 엔진은 템플릿에서 고치고 `gen/sync.py`로 옮긴다.
 - 게임 고리는 `docs/GRAPHICS.md`의 KRPG API. 새 기능은 새 파일 + `KRPG.onBuilt` / `KRPG.onFrame` / `KRPG.on(이벤트)`로 붙인다. `index.html`은 통째로 덮어쓰지 말고 `<script>` 한 줄씩 더한다.
 
 ## 글쓰기

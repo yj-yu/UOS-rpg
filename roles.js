@@ -1,11 +1,12 @@
-/* roles.js: 역할 고르기(새내기, 대학원생, 교직원, 등산객)와 역할별 이야기 길, 건물이 아닌 명소(정문, 하늘못, 대운동장, 배봉산) 발견.
-   자료: content/roles.json (ko + en). 저장: localStorage "uos.role.v1" {role, step, done:{역할:1}, spots:{id:1}}
-   명소 좌표는 campus.json 에서 이름으로 찾고, 못 찾으면 roles.json 의 c 를 쓴다. 배봉산 정상은 고도 격자에서 가장 높은 곳. */
+/* roles.js: 역할 고르기와 역할별 이야기 길, 건물이 아닌 명소 발견.
+   자료: content/roles.json (ko + en). 저장: localStorage "<학교id>.role.v1" {role, step, done:{역할:1}, spots:{id:1}}
+   명소 좌표는 campus.json 에서 이름(area)이나 종류(area_t)로 찾고, 못 찾으면 roles.json 의 c 를 쓴다.
+   peak 가 있으면 고도 격자에서 x > peak 인 곳 가운데 가장 높은 곳(뒷산 정상). */
 (function () {
   "use strict";
   const K = window.KRPG, L = (a, b) => I18N.L(a, b), $ = id => document.getElementById(id);
   const esc = s => String(s == null ? "" : s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
-  const SAVE = "uos.role.v1";
+  const SAVE = window.SCHOOL.id + ".role.v1";
   let S = { role: null, step: 0, done: {}, spots: {} };
   try { Object.assign(S, JSON.parse(localStorage.getItem(SAVE) || "{}")); } catch (e) {}
   const save = () => { try { localStorage.setItem(SAVE, JSON.stringify(S)); } catch (e) {} };
@@ -16,13 +17,17 @@
     const D = K.D, out = {};
     for (const s of DATA.spots) {
       let c = null;
-      if (s.peak) { // 고도 격자에서 x > peak 인 칸 중 가장 높은 곳
-        const [X0, Z0, X1, Z1] = D.bounds, n = D.hm.n; let best = -1e9;
+      if (s.peak) { // 고도 격자에서 가장 높은 곳. peak 가 수면 x > peak, [x0,z0,x1,z1] 이면 그 네모 안
+        const [X0, Z0, X1, Z1] = D.bounds, n = D.hm.n, box = Array.isArray(s.peak) ? s.peak : [s.peak, -1e9, 1e9, 1e9]; let best = -1e9;
         for (let r = 0; r < n; r++) for (let q = 0; q < n; q++) {
           const x = X0 + (X1 - X0) * q / (n - 1), z = Z0 + (Z1 - Z0) * r / (n - 1), v = D.hm.v[r * n + q];
-          if (x > s.peak && v > best) { best = v; c = [x, z]; }
+          if (x > box[0] && z > box[1] && x < box[2] && z < box[3] && v > best) { best = v; c = [x, z]; }
         }
-      } else if (s.area) {
+      } else if (s.near) { // 건물 이름: 그 건물 앞(중심에서 바깥쪽 dx, dz)
+        const B = K.buildings.find(B => B.b.n === s.near);
+        if (B) c = [B.c[0] + (s.dx || 0), B.c[1] + (s.dz || 0)];
+      }
+      if (!c && s.area) {
         const a = D.a.find(a => a.n === s.area || (s.area_t && a.t === s.area_t && Math.hypot(cen(a.p)[0] - s.c[0], cen(a.p)[1] - s.c[1]) < 80));
         if (a) c = cen(a.p);
       }
@@ -89,7 +94,8 @@
 
   K.onBuilt(function () {
     // HUD: 역할 줄, 역할 바꾸기 단추
-    const q = document.createElement("div"); q.id = "rolequest"; q.hidden = true; $("quest").after(q);
+    const col = document.createElement("div"); col.id = "qcol"; $("quest").before(col); col.appendChild($("quest"));
+    const q = document.createElement("div"); q.id = "rolequest"; q.hidden = true; col.appendChild(q);
     const b = document.createElement("button"); b.id = "b-role"; b.textContent = "⇄"; b.setAttribute("aria-label", L("역할 바꾸기", "Switch role")); $("menu").prepend(b);
     b.onclick = () => ready.then(pick);
     ready.then(() => {
@@ -101,7 +107,7 @@
     });
     // 건물 카드(E)로 목표 건물을 열면 도착
     K.on("visit", e => { const st = step(); if (st && st.b && e.B.b.n === st.b) setTimeout(() => arrive(st), 50); });
-    let f = 0;
+    let f = 0; const T0 = performance.now();
     K.onFrame(() => {
       if (!DATA || !SPOTS) return;
       const P = K.player;
@@ -113,7 +119,8 @@
             S.spots[id] = 1; save(); K.rpg.addXP(15, s.n);
             K.toast(L(`명소 발견: ${s.n}  +15 XP`, `Landmark found: ${s.n}  +15 XP`), true);
             const st0 = step();
-            if (!(st0 && st0.spot === id)) showLine(s.d, s.n);
+            // 시작하자마자(조작법 카드가 떠 있을 때) 만난 명소는 카드를 덮지 않고 알림으로만 보여 준다
+            if (!(st0 && st0.spot === id)) { if (!$("card").hidden || performance.now() - T0 < 15000) K.toast(s.d); else showLine(s.d, s.n); }
           }
         }
         // 이야기 길: 명소 목표는 다가가면 도착
