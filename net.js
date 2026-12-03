@@ -126,7 +126,11 @@
         const u = p.mesh.userData; if (u.legL) { p.w = (p.w || 0) + (p.m ? dt * 9 : 0); const a = p.m ? Math.sin(p.w) * .6 : 0; u.legL.rotation.x = a; u.legR.rotation.x = -a; }
       }
     });
-    K.net = { status, connect, disconnect, emote, peers };
+    // KAIST 판 차량, 전투 모듈이 부르는 함수들. 시립대 서버는 아직 차량, 주먹을 나누지 않으므로 혼자 하기처럼 동작한다.
+    const noop = () => {};
+    K.net = { status, connect, disconnect, emote, peers, online: false, isHost: false, id: null,
+      swing: noop, hurt: noop, respawn: noop, punchPeer: noop, hurtPeer: noop, hurtCar: noop, pushCar: noop,
+      claimVehicle: (key, done) => done && done(true), releaseVehicle: noop };
     if (URL0 && get("uos.net.auto") === "1" && !navigator.webdriver) setTimeout(connect, 1500);
   });
 })();

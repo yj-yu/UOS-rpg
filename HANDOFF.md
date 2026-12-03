@@ -6,12 +6,17 @@
 - 공개 주소: https://yj-yu.github.io/UOS-rpg/ (main push → `.github/workflows/pages.yml` 배포)
 - three.js r160 UMD(`three.min.js`), 빌드 도구 없음, 모듈은 `<script>`로 붙는 순수 JS. 전역 이름은 KAIST 판과 같은 `window.KRPG`(그래픽 고리 호환).
 - 들어 있는 것: 지형(고도 161x161, 배봉산 포함), 바닥 그림(OSM 면, 길), 건물 1321채(캠퍼스 안 37), 1937년 등록문화재 세 동(경농관, 박물관, 자작마루)은 빨간 벽돌색, 나무, 걷기/달리기/충돌, 3인칭 카메라, 휴대폰 막대, 건물 카드(E), 경험치와 레벨, 칭호, 탐험 퀘스트 10개, 알쓸신잡 11개, 역할 4개와 역할별 이야기 길, 명소 5곳(정문, 하늘못, 대운동장, 후문, 배봉산 정상과 보루 터), 미니맵 목적지 별, 영어판(`?lang=en`), 품질 단계(`?gfx=low|mid|high`).
-- 시작 위치: 정문 안쪽 100주년기념관 앞.
+- 시작 위치: 정문 안쪽 길, 동쪽을 본다.
+- 2026-12-03 3차: KAIST RPG(main cdaf06f)의 GTA식 놀이를 통째로 옮겼다. 사람 캐릭터 모델, 걷기/점프/주먹(F), 차 타기와 차 뺏기(E), 운전, 차종 넷(경차, 세단, SUV, 셔틀)과 로드스터, 경찰차와 수배 별, 보행자 싸움, 셔틀 운전 알바. 멀티플레이는 위치와 이모트만 맞추고 차와 싸움은 혼자 하는 놀이다.
 
 ## 파일
 | 파일 | 내용 |
 | --- | --- |
-| `index.html` | 껍데기. 스크립트 순서: three, config, i18n, world, player, rpg, ui, roles, landmarks, food, npc, net, main |
+| `index.html` | 껍데기. 스크립트 순서: three, config, i18n, world, uos-gta, uos-traffic, player, combat, fleet-specs, fleet-roadster, fleet-details, fleet-police-model, fleet-models, fleet-adapter, campus-olev-model, vehicles, wanted, shuttle-job, rpg, ui, roles, landmarks, food, npc, net, main |
+| `uos-gta.js` | KAIST에서 온 모듈이 기대하는 고리를 시립대 지도로 채움: `K.walkHeightAt`, `K.roadAt`(20m 격자), 물 관련 빈 값, `K.createShuttleRoute`(교내 순환로 위 정류장 6곳) |
+| `uos-traffic.js` | `window.CampusTraffic`(차 순환로 east/west/north/research/clinic/southwest/forecourt, 교차점, 택시 승강장, 세워 둔 차)와 `window.CampusPeople`(보행자 모이는 건물). 순환로는 `python3 tools/traffic_loops.py`로 campus.json 도로 그래프에서 찾은 것(교차점은 한 도로 위의 공유 꼭짓점이어야 함) |
+| `player.js`, `combat.js`, `vehicles.js`, `wanted.js`, `shuttle-job.js`, `fleet-*.js`, `campus-olev-model.js`, `ui.js`, `ui.css` | KAIST RPG에서 복사. 바꾼 곳은 시작 위치, 저장 키(`uos.*`), 셔틀 이름과 정류장, `window.CampusTraffic`/`CampusPeople` 읽기뿐. KAIST 쪽이 고쳐지면 같은 파일을 다시 복사하고 이 차이만 다시 넣는다 |
+| `content/vehicles/distance.json` | 차종별 원거리 표시 자료(KAIST와 같음) |
 | `world.js` | `KRPG.buildWorld(D)`: 렌더러, 지형, 바닥 캔버스, 건물(벽 메시 1 + 지붕 메시 1), 나무, 빛, 건물 찾기 격자 |
 | `player.js` | 캐릭터, 입력, 충돌, 카메라, 위치 저장 `uos.pos`, 이벤트 버스 `KRPG.on/emit` |
 | `rpg.js` | XP, 레벨, 칭호, 퀘스트(건물 이름으로 묶음), 방문 처리. 저장 `uos.rpg.v1` |
@@ -28,6 +33,7 @@
 | `tools/site.json` | 학교 설정: 원점(127.0588E, 37.5838N), 범위, 캠퍼스 경계 OSM way 1012785889, 건물 종류 정규식 `kinds`, 이름별 손질 `overrides`(층, 높이, 색, 영어 이름) |
 | `tools/fetch_osm.py`, `tools/build_campus.py` | OSM과 고도 타일 받기, campus.json 만들기 |
 | `tests/run.js`, `tests/boot.js` | Playwright 스모크(데스크톱, 휴대폰 영어판) |
+| `tests/gta.js` | 차종 넷, 차 뺏기, 운전해서 움직이는지 |
 
 ## 지도 메모
 - OSM에 시립대 건물 번호가 없어서 `d`는 비어 있다. 퀘스트와 저장은 이름 또는 `osm` id를 쓴다.

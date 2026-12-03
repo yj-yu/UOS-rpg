@@ -20,7 +20,7 @@
       return { p, len };
     }).filter(r => r.p.length >= 2 && r.len > 30);
     if (!paths.length) return;
-    const N = K.tier === "low" ? 14 : 26, types = [];
+    const N = K.tier === "low" ? 8 : 16, types = [];
     for (const t of J.types) for (let i = 0; i < t.w; i++) types.push(t);
     const list = [];
     for (let i = 0; i < N; i++) {
@@ -67,9 +67,7 @@
       // 가까운 사람(건물 카드보다 뒤 순위: 건물이 가까우면 ui.js 가 먼저 쓴다)
       if ((fr & 7) === 0) {
         let best = null, bd = 3.2; for (const n of list) { const d = Math.hypot(n.x - P.pos.x, n.z - P.pos.z); if (d < bd) { bd = d; best = n; } }
-        near = best; const h = $("hint");
-        if (near && h.hidden) { h.textContent = (K.mobile ? "" : "E  ") + L(`${near.t.n}과 이야기`, `Talk to ${near.t.n}`); h.hidden = false; h.dataset.npc = h.textContent; }
-        else if (!near && h.dataset.npc) { if (h.textContent === h.dataset.npc) h.hidden = true; delete h.dataset.npc; }
+        near = best;
       }
       cardWasOpen = !$("card").hidden;
     });
