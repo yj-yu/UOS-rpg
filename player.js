@@ -133,7 +133,7 @@
 
     // 시작 위치: 정문을 막 들어선 자리에서 캠퍼스 안쪽(동쪽)을 본다
     const START_YAW = Math.PI / 2;
-    const P = K.player = { pos: new T.Vector3(-318, 0, 37), yaw: START_YAW, speed: 0, run: false, mesh: null, cam: { yaw: -START_YAW, pitch: .3, dist: 14 } };
+    const P = K.player = { pos: new T.Vector3(-318, 0, 37), yaw: START_YAW, speed: 0, run: false, mesh: null, cam: { yaw: START_YAW + Math.PI, pitch: .3, dist: 14 } };
     P.setLook = obj => { if (P.mesh) scene.remove(P.mesh); P.mesh = obj; scene.add(obj); };
     P.setLook(makeStudent());
     function openWater(x, z) {
@@ -171,7 +171,7 @@
       K.waterbirds?.releaseGoose?.();
       resetJump();
       P.pos.set(spawn[0], hAt(...spawn), spawn[1]);
-      P.yaw = START_YAW; P.cam.yaw = -START_YAW; P.speed = 0;
+      P.yaw = START_YAW; P.cam.yaw = START_YAW + Math.PI; P.speed = 0;
       checkSpawn = true;
     };
     P.respawn();
