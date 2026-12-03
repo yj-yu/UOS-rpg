@@ -1,0 +1,28 @@
+{
+ "note": "학교마다 다른 걷는 사람 대사. talk은 아무 데서나, near는 rx에 맞는 건물이 120m 안에 있을 때. 공개 자료 바탕, 실존 인물 이름 금지.",
+ "talk": [
+  {"t": "반값 등록금 덕에 부모님 앞에서 조금은 당당해요.", "en": "Thanks to half-price tuition, I can face my parents with a little more pride."},
+  {"t": "청량리역에서 버스 타면 금방이에요. 회기역에서 걸어오는 날도 있고요.", "en": "It's a quick bus ride from Cheongnyangni Station. Some days I walk from Hoegi."},
+  {"t": "장산곶매가 상징이라는 거, 입학하고 한참 뒤에 알았어요.", "en": "I only learned the Jangsangot falcon was our symbol long after I enrolled."},
+  {"t": "5월 대동제 때는 운동장 쪽 소리가 강의실까지 넘어와요.", "en": "During the May festival, the noise from the field drifts right into the lecture halls."},
+  {"t": "가을 인향제는 동아리들이 꾸며서 봄 축제랑 느낌이 또 달라요.", "en": "The autumn Inhyang Festival is run by clubs, so it feels different from the spring one."},
+  {"t": "봄에 정문 쪽 꽃 피면 학교가 갑자기 예뻐 보여요. 시험 기간만 아니면요.", "en": "When the flowers bloom by the main gate, the school suddenly looks pretty. Unless it's exam week."},
+  {"t": "하늘못을 예전엔 배봉탕이라고도 불렀다던데, 이름이 정겨워서 좋아요.", "en": "I heard the pond used to be nicknamed Baebongtang. I like how homely that sounds."},
+  {"t": "시대인이라는 말, 처음엔 어색했는데 이제는 자연스럽게 나와요.", "en": "'Sidaein' felt awkward at first. Now it just slips out."},
+  {"t": "도시과학이 강한 학교라 그런지 친구들이 길 걷다가 건물 얘기를 자주 해요.", "en": "Maybe because we're strong in urban science, my friends keep talking about buildings while we walk."},
+  {"t": "학교 근처 골목 밥집들, 시험 끝나는 날엔 자리가 없어요.", "en": "The alley restaurants near school have no free tables on the last day of exams."},
+  {"t": "옛 이름이 서울농업대학이었대요. 그래서 온실이 아직 있나 봐요.", "en": "The old name was Seoul Agricultural College. Maybe that's why there's still a greenhouse."},
+  {"t": "서울에 있는데도 캠퍼스 안은 의외로 조용해서 놀랐어요.", "en": "It's in the middle of Seoul, yet the campus is surprisingly quiet."},
+  {"t": "U, Our Star라는 슬로건, 친구들이랑 말장난으로 자주 써요.", "en": "We use the slogan 'U, Our Star' for puns all the time."},
+  {"t": "공강 땐 배봉산 보루까지 올라가 보세요. 서울 동쪽이 한눈에 보여요.", "en": "On a free period, climb up to the Baebongsan fort site. You can see all of east Seoul."}
+ ],
+ "near": [
+  {"rx": "자작마루", "t": "자작마루는 1937년에 지은 옛 강당이래요. 안에 들어가면 나무 냄새가 나요.", "en": "Jajak Maru is the old auditorium from 1937. It smells of wood inside."},
+  {"rx": "경농관", "t": "경농관 이름은 옛 농업학교 본관에서 왔대요. 볼 때마다 백 년 전을 상상해요.", "en": "Gyeongnong Hall is named after the old agricultural school's main building. I picture a century ago every time."},
+  {"rx": "박물관", "t": "학교 박물관은 무료라서 비 오는 공강에 딱이에요.", "en": "The university museum is free, perfect for a rainy free period."},
+  {"rx": "100주년", "t": "100주년 기념관은 개교 100년째에 열었어요. 저는 101년째에 입학했고요.", "en": "Centennial Hall opened in the school's 100th year. I enrolled in the 101st."},
+  {"rx": "중앙도서관", "t": "중앙도서관 창가에 앉으면 배봉산 쪽 나무가 보여서 눈이 덜 피곤해요.", "en": "From the window seats in the Central Library you can see the trees toward Baebongsan. Easier on the eyes."},
+  {"rx": "대강당", "t": "대강당 행사 있는 날은 정문부터 사람이 줄을 서요.", "en": "On days with an event in the main auditorium, the line starts at the main gate."},
+  {"rx": "배봉관", "t": "배봉관이라는 이름, 바로 옆 산에서 따온 거겠죠?", "en": "Baebong Hall must be named after the hill right next to it, right?"}
+ ]
+}
