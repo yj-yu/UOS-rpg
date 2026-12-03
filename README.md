@@ -4,7 +4,7 @@
 
 An open-world 3D RPG on the University of Seoul's Jeonnong-dong campus. Pick a role (freshman, grad student, staff, or Baebongsan hiker), walk its route, discover buildings and landmarks, and level up. (English: add `?lang=en`)
 
-- 플레이: https://yj-yu.github.io/uos-rpg/
+- 플레이: https://yj-yu.github.io/UOS-rpg/
 - 조작: WASD 또는 화살표로 걷기, Shift 달리기, 마우스 끌기로 시점, 건물 가까이에서 E. 휴대폰은 왼쪽 막대와 화면 끌기.
 - ⇄ 단추로 역할을 바꿀 수 있습니다. 미니맵의 노란 별이 다음 목적지입니다.
 - 그래픽이 무거우면 주소 끝에 `?gfx=low`.
