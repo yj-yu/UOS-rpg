@@ -136,6 +136,36 @@ window.SCHOOL = {
    "kind": "dorm",
    "goal": 3,
    "xp": 80
+  },
+  {
+   "id": "labs",
+   "t": [
+    "연구동 4곳 들여다보기",
+    "Peek into 4 research buildings"
+   ],
+   "kind": "lab",
+   "goal": 4,
+   "xp": 120
+  },
+  {
+   "id": "clubs",
+   "t": [
+    "동아리방과 체육 시설 3곳",
+    "3 club rooms and sports spots"
+   ],
+   "kind": "club",
+   "goal": 3,
+   "xp": 75
+  },
+  {
+   "id": "office",
+   "t": [
+    "본부와 행정 건물 2곳",
+    "2 admin buildings"
+   ],
+   "kind": "admin",
+   "goal": 2,
+   "xp": 60
   }
  ],
  "allGoals": [
