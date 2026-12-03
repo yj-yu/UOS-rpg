@@ -38,3 +38,8 @@ Object.assign(window.SCHOOL, {
   "Jeonnong-dong campus"
  ]
 });
+
+/* school-landmarks: 대표 랜드마크(campus-landmarks.js가 읽는다). 자리는 OSM 노드와 길, 모양은 공개 자료 설명을 보고 단순화한 것 */
+window.SCHOOL.landmarks = [
+ {"id": "mascot", "kind": "animal", "at": [-110, -80]}
+];
