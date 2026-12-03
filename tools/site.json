@@ -1,0 +1,121 @@
+{
+ "name": "서울시립대학교 전농동 캠퍼스",
+ "name_en": "University of Seoul, Jeonnong-dong campus",
+ "origin": [
+  127.0588,
+  37.5838
+ ],
+ "bbox": [
+  127.0505,
+  37.5775,
+  127.068,
+  37.59
+ ],
+ "tiles": [
+  3,
+  3
+ ],
+ "campus_relation": null,
+ "campus_way": 1012785889,
+ "kinds": [
+  [
+   "dorm",
+   "생활관|기숙사|국제학사|dormitory"
+  ],
+  [
+   "food",
+   "식당|카페|cafeteria|restaurant|cafe"
+  ],
+  [
+   "library",
+   "도서관|library"
+  ],
+  [
+   "club",
+   "학생회관|대강당|웰니스|체육|자작마루|sports"
+  ],
+  [
+   "admin",
+   "대학본부|관리소|본관 |admin"
+  ],
+  [
+   "lab",
+   "연구|실험|온실|집하장|institute|lab"
+  ]
+ ],
+ "overrides": {
+  "경농관": {
+   "fl": 1,
+   "h": 7.5,
+   "col": "#a3543f",
+   "rcol": "#5e5a57",
+   "en": "Gyeongnong Hall"
+  },
+  "서울시립대학교박물관": {
+   "fl": 1,
+   "h": 6.5,
+   "col": "#a85a44",
+   "rcol": "#5e5a57",
+   "en": "University of Seoul Museum"
+  },
+  "자작마루": {
+   "fl": 1,
+   "h": 9,
+   "col": "#a0503b",
+   "rcol": "#55514e",
+   "en": "Jajak Maru (old auditorium)"
+  },
+  "건설공학관": {
+   "fl": 8
+  },
+  "재활용품집하장": {
+   "fl": 1
+  },
+  "자동화온실": {
+   "fl": 1,
+   "en": "Automated Greenhouse"
+  },
+  "건축구조실험동": {
+   "fl": 2
+  },
+  "서울시립대학교 관리소": {
+   "fl": 1
+  },
+  "100주년 기념관": {
+   "en": "Centennial Hall"
+  },
+  "음악관": {
+   "en": "Music Hall"
+  },
+  "시대융합관": {
+   "en": "Sidae Convergence Hall"
+  },
+  "과학기술관": {
+   "en": "Science and Technology Hall"
+  },
+  "미디어관": {
+   "en": "Media Hall"
+  },
+  "생활관": {
+   "en": "Dormitory"
+  },
+  "국제학사(신관)": {
+   "en": "International House (New)"
+  },
+  "국제학사(본관)": {
+   "en": "International House (Main)"
+  },
+  "학생회관": {
+   "en": "Student Union"
+  },
+  "스마트연구동": {
+   "en": "Smart Research Building"
+  },
+  "언무관": {
+   "en": "Eonmu Hall"
+  },
+  "중앙도서관": {
+   "en": "Central Library"
+  }
+ }
+}

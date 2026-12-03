@@ -1,0 +1,307 @@
+{
+ "note": "역할별 이야기 길과 명소. 사실은 facts.json 과 같은 출처(docs/CONTENT.md), 나머지 장면은 지어낸 이야기. 실존 인물 이름 금지.",
+ "spots": [
+  {
+   "id": "gate",
+   "n": "정문",
+   "c": [
+    -352,
+    31
+   ],
+   "r": 22,
+   "d": "서울시립대로 쪽 정문. 버스에서 내린 사람들이 여기서 하루를 시작한다. 바로 안쪽에 1937년 빨간 벽돌 경농관이 보인다.",
+   "en": {
+    "n": "Main Gate",
+    "d": "The main gate on Seoulsiripdae-ro. People stepping off the bus start their day here. Just inside you can see Gyeongnong Hall, red brick from 1937."
+   }
+  },
+  {
+   "id": "pond",
+   "n": "하늘못",
+   "area": "하늘못",
+   "c": [
+    244,
+    -17
+   ],
+   "r": 26,
+   "d": "지도에 하늘못이라고 적힌 교내 연못. 물가 벤치는 시험 기간에 머리 식히는 자리로 인기가 많다.",
+   "en": {
+    "n": "Haneul Pond",
+    "d": "The campus pond, marked Haneulmot on the map. The benches by the water are a favorite spot to cool your head during exams."
+   }
+  },
+  {
+   "id": "field",
+   "n": "대운동장",
+   "area_t": "track",
+   "c": [
+    -17,
+    288
+   ],
+   "r": 40,
+   "d": "트랙이 둘러싼 대운동장. 체육대회 날이면 학과마다 응원 소리가 겹친다.",
+   "en": {
+    "n": "Main Field",
+    "d": "The big sports field ringed by a running track. On sports day every department's cheering overlaps here."
+   }
+  },
+  {
+   "id": "backgate",
+   "n": "후문",
+   "c": [
+    130,
+    -138
+   ],
+   "r": 20,
+   "d": "배봉산 쪽으로 이어지는 후문. 기숙사와 도서관을 오가는 지름길이다.",
+   "en": {
+    "n": "Back Gate",
+    "d": "The back gate toward Baebongsan, a shortcut between the dorms and the library."
+   }
+  },
+  {
+   "id": "peak",
+   "n": "배봉산 정상",
+   "peak": 300,
+   "c": [
+    700,
+    200
+   ],
+   "r": 30,
+   "d": "배봉산 꼭대기. 지도에 배봉산 보루라고 적힌 옛 방어 시설 터가 있고, 서쪽으로 캠퍼스 지붕들이 내려다보인다. 데크길이 산을 한 바퀴 두른다.",
+   "en": {
+    "n": "Baebongsan Summit",
+    "d": "The top of Baebongsan. The map marks an old defensive post here, the Baebongsan fort, and campus rooftops spread out to the west. A wooden deck trail loops around the hill."
+   }
+  }
+ ],
+ "roles": [
+  {
+   "id": "fresh",
+   "icon": "🎒",
+   "n": "새내기",
+   "d": "입학 첫 주. 정문에서 출발해 캠퍼스를 익힌다.",
+   "color": "#1a5fb4",
+   "xp": 150,
+   "en": {
+    "n": "Freshman",
+    "d": "Your first week. Start at the main gate and learn the campus."
+   },
+   "steps": [
+    {
+     "spot": "gate",
+     "t": "정문에서 출발하기",
+     "say": "버스에서 내리자 정문이 보인다. 오늘은 지도 앱 없이 걸어 보기로 한다.",
+     "en": {
+      "t": "Start at the main gate",
+      "say": "Stepping off the bus, you see the main gate. Today you decide to walk without a map app."
+     }
+    },
+    {
+     "b": "경농관",
+     "t": "경농관 들러 보기(E)",
+     "say": "1937년에 지은 벽돌 건물. 학교가 농업학교였던 시절의 이름이 그대로 남아 있다.",
+     "en": {
+      "t": "Visit Gyeongnong Hall (E)",
+      "say": "A brick building from 1937. It still carries the name from the school's days as an agricultural school."
+     }
+    },
+    {
+     "b": "학생회관",
+     "t": "학생회관에서 동아리 박람회 구경(E)",
+     "say": "부스마다 사람을 부른다. 받은 전단이 벌써 한 움큼이다.",
+     "en": {
+      "t": "Check out the club fair at the Student Union (E)",
+      "say": "Every booth is calling out. You already have a fistful of flyers."
+     }
+    },
+    {
+     "b": "중앙도서관",
+     "t": "중앙도서관 자리 찾기(E)",
+     "say": "열람실 좌석 배정기 앞에서 잠깐 멈춘다. 첫 학기니까 일단 창가 자리.",
+     "en": {
+      "t": "Find a seat at the Central Library (E)",
+      "say": "You pause at the seat kiosk. First semester, so a window seat it is."
+     }
+    },
+    {
+     "spot": "pond",
+     "t": "하늘못에서 한숨 돌리기",
+     "say": "물가 벤치에 앉으니 첫 주가 조금 덜 낯설다.",
+     "en": {
+      "t": "Take a breather at Haneul Pond",
+      "say": "Sitting on the bench by the water, the first week feels a little less strange."
+     }
+    }
+   ]
+  },
+  {
+   "id": "grad",
+   "icon": "🔬",
+   "n": "대학원생",
+   "d": "논문 마감 주간. 연구실과 도서관 사이를 오간다.",
+   "color": "#5b3f8c",
+   "xp": 180,
+   "en": {
+    "n": "Grad Student",
+    "d": "Thesis deadline week. Back and forth between lab and library."
+   },
+   "steps": [
+    {
+     "b": "정보기술관",
+     "t": "정보기술관 연구실 출근(E)",
+     "say": "밤새 돌린 실험 결과가 나왔다. 그래프가 생각보다 예쁘다.",
+     "en": {
+      "t": "Head to the lab in the IT Building (E)",
+      "say": "The overnight experiment finished. The graph looks better than expected."
+     }
+    },
+    {
+     "b": "중앙도서관",
+     "t": "중앙도서관에서 참고문헌 찾기(E)",
+     "say": "찾던 논문이 서가 맨 아래 칸에 있다. 오늘 운이 좋다.",
+     "en": {
+      "t": "Find references at the Central Library (E)",
+      "say": "The paper you needed is on the bottom shelf. Lucky day."
+     }
+    },
+    {
+     "b": "국제도시과학대학원",
+     "t": "국제도시과학대학원 세미나 듣기(E)",
+     "say": "다른 전공 세미나에서 내 문제를 풀 힌트를 얻었다.",
+     "en": {
+      "t": "Sit in on a seminar at the International School of Urban Sciences (E)",
+      "say": "A seminar from another field gives you a hint for your own problem."
+     }
+    },
+    {
+     "b": "학생회관",
+     "t": "학생회관에서 늦은 점심(E)",
+     "say": "식판을 들고 앉으니 오늘 처음으로 휴대폰을 내려놓는다.",
+     "en": {
+      "t": "Late lunch at the Student Union (E)",
+      "say": "Tray in hand, you put your phone down for the first time today."
+     }
+    },
+    {
+     "spot": "peak",
+     "t": "배봉산 정상에서 머리 식히기",
+     "say": "정상에서 보니 연구실 창문이 손톱만 하다. 마감도 조금 작아 보인다.",
+     "en": {
+      "t": "Clear your head on Baebongsan summit",
+      "say": "From the top, the lab window looks tiny. So does the deadline."
+     }
+    }
+   ]
+  },
+  {
+   "id": "staff",
+   "icon": "🗂️",
+   "n": "교직원",
+   "d": "행사 날. 보이지 않는 곳에서 학교가 굴러가게 만든다.",
+   "color": "#2f6f4f",
+   "xp": 160,
+   "en": {
+    "n": "University Staff",
+    "d": "Event day. You keep the school running from behind the scenes."
+   },
+   "steps": [
+    {
+     "b": "대학본부",
+     "t": "대학본부에서 행사 준비 회의(E)",
+     "say": "좌석 배치, 안내판, 비 올 때 동선까지. 회의록이 세 장째다.",
+     "en": {
+      "t": "Event prep meeting at the University Center (E)",
+      "say": "Seating, signs, even a rain plan. The minutes are on page three."
+     }
+    },
+    {
+     "spot": "gate",
+     "t": "정문 안내판 확인",
+     "say": "방문객이 헤매지 않게 화살표 방향을 하나 고쳐 단다.",
+     "en": {
+      "t": "Check the signs at the main gate",
+      "say": "You fix one arrow so visitors won't get lost."
+     }
+    },
+    {
+     "b": "대강당",
+     "t": "대강당 음향과 조명 점검(E)",
+     "say": "마이크 테스트, 하나 둘. 무대 뒤 스태프들과 눈인사를 나눈다.",
+     "en": {
+      "t": "Check sound and lights at the Main Auditorium (E)",
+      "say": "Mic check, one, two. You nod to the crew backstage."
+     }
+    },
+    {
+     "b": "100주년 기념관",
+     "t": "100주년기념관에서 손님 맞이(E)",
+     "say": "행사는 별일 없이 끝났다. 별일 없게 만드는 게 가장 큰 일이었다.",
+     "en": {
+      "t": "Welcome guests at Centennial Hall (E)",
+      "say": "The event ended without a hitch. Making it hitch-free was the real job."
+     }
+    }
+   ]
+  },
+  {
+   "id": "hiker",
+   "icon": "🥾",
+   "n": "배봉산 등산객",
+   "d": "동네 주민. 캠퍼스를 지나 배봉산에 오른다.",
+   "color": "#c0562b",
+   "xp": 150,
+   "en": {
+    "n": "Baebongsan Hiker",
+    "d": "A local walking through campus on the way up Baebongsan."
+   },
+   "steps": [
+    {
+     "spot": "gate",
+     "t": "정문으로 들어서기",
+     "say": "주말 아침, 캠퍼스는 조용하다. 산으로 가는 길에 학교 구경을 하기로 한다.",
+     "en": {
+      "t": "Enter through the main gate",
+      "say": "A quiet weekend morning on campus. You decide to look around on the way to the hill."
+     }
+    },
+    {
+     "b": "서울시립대학교박물관",
+     "t": "박물관 건물 앞 둘러보기(E)",
+     "say": "옛 농업학교 교사였던 벽돌 건물이 지금은 박물관이다.",
+     "en": {
+      "t": "Look around the Museum (E)",
+      "say": "The brick building that once held the agricultural school's classrooms is now a museum."
+     }
+    },
+    {
+     "b": "자작마루",
+     "t": "자작마루 지나가기(E)",
+     "say": "1937년 강당. 페인트를 벗겨 낸 빨간 벽돌이 햇빛에 따뜻하다.",
+     "en": {
+      "t": "Pass by Jajak Maru (E)",
+      "say": "The 1937 auditorium. With the paint stripped off, the red brick glows warm in the sun."
+     }
+    },
+    {
+     "spot": "field",
+     "t": "대운동장 한 바퀴",
+     "say": "트랙에서 아침 운동하는 사람들 틈에 섞여 한 바퀴 돈다.",
+     "en": {
+      "t": "One lap of the main field",
+      "say": "You join the morning joggers for a lap of the track."
+     }
+    },
+    {
+     "spot": "peak",
+     "t": "배봉산 정상 도착",
+     "say": "정상! 옛 보루 터 안내판을 읽으며 숨을 고른다. 캠퍼스와 동네가 한눈에 들어온다. 내려가는 길은 데크길로.",
+     "en": {
+      "t": "Reach Baebongsan summit",
+      "say": "The top! You catch your breath reading the old fort signboard. Campus and neighborhood in one view. You take the deck trail down."
+     }
+    }
+   ]
+  }
+ ]
+}
