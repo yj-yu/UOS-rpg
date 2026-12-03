@@ -14,3 +14,4 @@
 | 하늘못, 배봉산보루, 운동장 트랙, 정문 근처 버스정류장 | OpenStreetMap(지도 이름) |
 | 학식 위치와 운영 시간(학생회관 1층, 2층 아느칸, 자연과학관 1층, 대학본부) | creatrip 방문기(2023년 9월) https://creatrip.com/blog/14090 , 실제 식단은 학교 식단표 링크로 안내 |
 | 층수 최소값 | 학교 강의실 사용 안내의 학과 사무실 층 https://www.uos.ac.kr/kor/html/life/facility/booking-guide/booking-guide.do , 시대융합관 지상 5층 https://vmspace.com/project/project_view.html?base_seq=MzE3Mw== |
+| 상징 동물 장산곶매(1989년 10월 설문), 교명 변천(1956, 1974, 1981), 영문 교명 1997년, 하늘못, 박물관 1984년 9월 개관과 무료 관람, 대동제와 인향제, '시대인', 1997년 도시과학 특성화 | https://ko.wikipedia.org/wiki/서울시립대학교 (2026-12-03 확인) |
