@@ -1,0 +1,22 @@
+{
+ "note": "캠퍼스를 걷는 사람들. 모두 지어낸 인물이고 실존 인물 이름은 쓰지 않는다. 웃음은 상황과 자기 자신을 향한다.",
+ "types": [
+  {"id":"student","n":"지나가는 학생","color":"#2d6cdf","w":5,"en":{"n":"Passing student"},
+   "say":[{"t":"조별 과제 회의가 세 개 겹쳤어요. 저는 지금 두 번째 회의로 가는 중이에요.","en":"Three group meetings overlap today. I'm on my way to the second one."},
+          {"t":"학생회관 1층은 점심시간 시작하자마자 가야 줄이 짧아요.","en":"Hit the Student Union cafeteria right when lunch opens and the line is short."},
+          {"t":"중도 자리 잡으셨어요? 시험 기간엔 아침에 오셔야 해요.","en":"Got a seat at the library? In exam season you have to come in the morning."},
+          {"t":"하늘못 벤치에서 커피 마시는 게 제 공강 루틴이에요.","en":"Coffee on the Haneul Pond bench is my break-time routine."}]},
+  {"id":"grad","n":"바쁜 대학원생","color":"#6b4fa0","w":2,"en":{"n":"Busy grad student"},
+   "say":[{"t":"실험 돌려 놓고 밥 먹으러 나왔어요. 돌아가면 끝나 있길 빌고 있어요.","en":"I left an experiment running and came out to eat. Praying it's done when I'm back."},
+          {"t":"배봉산 정상 찍고 오면 이상하게 코드가 잘 짜져요.","en":"After a walk up Baebongsan my code somehow comes out better."}]},
+  {"id":"staff","n":"행사 준비하는 교직원","color":"#2f7a55","w":1,"en":{"n":"Staff member setting up an event"},
+   "say":[{"t":"안내판 하나 바꾸면 길 묻는 분이 확 줄어요. 오늘도 화살표를 고치러 가요.","en":"Change one sign and far fewer people get lost. Off to fix an arrow again."},
+          {"t":"대강당 행사가 끝나면 의자 수를 다시 세요. 다음 행사 준비의 시작이죠.","en":"After an auditorium event we count the chairs again. That's how the next event starts."}]},
+  {"id":"hiker","n":"배봉산 가는 주민","color":"#c0562b","w":2,"en":{"n":"Neighbor heading to Baebongsan"},
+   "say":[{"t":"학교 지나서 배봉산 가면 딱 좋아요. 데크길이라 발이 편해요.","en":"Cutting through campus to Baebongsan is perfect. The deck trail is easy on the feet."},
+          {"t":"저 빨간 벽돌 건물들, 제가 어릴 때도 저 모습이었어요.","en":"Those red brick buildings looked just the same when I was a kid."}]},
+  {"id":"keeper","n":"화단 가꾸는 분","color":"#7a8a3a","w":1,"en":{"n":"Gardener tending the beds"},
+   "say":[{"t":"봄마다 꽃 심는 순서가 있어요. 정문 쪽부터 피어야 들어오는 사람들이 좋아하거든요.","en":"There's an order to spring planting. The gate side blooms first so people coming in see it."},
+          {"t":"낙엽은 하루만 안 쓸어도 길이 달라 보여요. 그래서 아침이 제일 바빠요.","en":"Skip one day of sweeping leaves and the paths look different. Mornings are the busiest."}]}
+ ]
+}
