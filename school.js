@@ -226,3 +226,5 @@ window.SCHOOL.shuttle = { loop: "east", stops: [
     ["law", "법학관", "Law School", "법학관", null, 3.5],
     ["museum", "박물관", "Museum", "서울시립대학교박물관", null, 3.5]
   ] };
+// school-facades: 건물 외벽 종류(campus-facades.js가 읽는다). 근거: 서울시 미디어허브 사진 기사에 콘크리트 건물 사이로 붉은 벽돌의 경농관, 자작마루, 박물관이 있고 100주년 기념관은 붉은 벽돌과 회색 벽돌로 지었다고 나옴
+window.SCHOOL.facades = { mix: { ribbon: .5, brick: .3, stone: .1, glass: .1 }, names: [["경농관|자작마루|박물관|100주년", "brick"], ["생활관|국제학사", "dorm"], ["자동화온실", "glass"]], tint: { brick: "#ffffff" } };
