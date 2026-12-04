@@ -25,3 +25,5 @@
 | 배봉탕(하늘못) 데이트 명소, 생일자를 연못에 던지던 전통과 그 폐지, 법학관 공공건축상 | 한국경제 생글생글 https://sgsg.hankyung.com/article/2012022365851 (2026-12-04 확인) |
 | 하늘못 위치(중앙도서관 앞), 음악관 피아노 외관과 잔디, 경농관 2013 문화공간과 서울시 건축상, 정문 시계탑과 100주년기념관, 촬영지 | 서울시립대 소식지 https://www.uos.ac.kr/html/prom/newsletter_vol_87/vol87/sub5.htm (2026-12-04 확인) |
 | 배봉산 110m, 고구려 보루 구조와 서울시 기념물, 중랑천 서쪽 첫 고구려 관방유적, 이름 유래 두 이야기 | 내 손안에 서울 https://mediahub.seoul.go.kr/archives/1286365 (2026-12-04 확인) |
+- 응원단: https://www.inews24.com/view/2007470
+- 행사: https://www.dhnews.co.kr/news/view/1065603464497207

@@ -232,12 +232,14 @@
    "icon": "🪶",
    "n": "이루매 깃털",
    "d": "상징 새 장산곶매의 어린 매, 마스코트 이루매가 떨어뜨린 갈색 깃털.",
+   "h": "어린 매가 내려앉는 학교 본부 근처",
    "at": {
     "near": "^대학본부$"
    },
    "en": {
     "n": "Irumae feather",
-    "d": "A brown feather dropped by Irumae, the young Jangsan-got hawk mascot."
+    "d": "A brown feather dropped by Irumae, the young Jangsan-got hawk mascot.",
+    "h": "Near the main office where a young hawk lands"
    }
   },
   {
@@ -245,12 +247,14 @@
    "icon": "🎂",
    "n": "젖지 않은 생일 고깔",
    "d": "배봉탕에 던지던 전통이 사라진 덕에 멀쩡히 남은 생일 고깔.",
+   "h": "생일 맞은 사람을 던지던 옛 연못가",
    "at": {
     "area": "^하늘못$"
    },
    "en": {
     "n": "Dry birthday hat",
-    "d": "A party hat that stayed dry now that nobody gets tossed into the pond."
+    "d": "A party hat that stayed dry now that nobody gets tossed into the pond.",
+    "h": "The pond where birthday people used to get thrown"
    }
   },
   {
@@ -258,12 +262,14 @@
    "icon": "🧾",
    "n": "반값 등록금 고지서",
    "d": "2012년 전국 대학 가운데 처음 반값 등록금을 시작한 학교의 고지서.",
+   "h": "등록금을 반으로 줄인 결정이 나온 건물",
    "at": {
     "near": "^대학본부$"
    },
    "en": {
     "n": "Half tuition bill",
-    "d": "A bill from the first university in Korea to halve tuition, starting in 2012."
+    "d": "A bill from the first university in Korea to halve tuition, starting in 2012.",
+    "h": "The building where tuition was cut in half"
    }
   },
   {
@@ -271,12 +277,14 @@
    "icon": "🕰️",
    "n": "정문 시계탑 열쇠고리",
    "d": "100주년기념관이 제일 먼저 보이는 정문 시계탑 모양 열쇠고리.",
+   "h": "정문 시계탑에서 제일 먼저 보이는 건물",
    "at": {
     "near": "^100주년 기념관$"
    },
    "en": {
     "n": "Clock tower keyring",
-    "d": "A keyring shaped like the main gate clock tower, right across from Centennial Hall."
+    "d": "A keyring shaped like the main gate clock tower, right across from Centennial Hall.",
+    "h": "The first building you see from the main gate clock"
    }
   },
   {
@@ -284,12 +292,14 @@
    "icon": "🌳",
    "n": "자작나무 껍질",
    "d": "자작마루 이름이 된 자작나무의 하얀 껍질.",
+   "h": "하얀 껍질 나무 이름을 단 옛 강당",
    "at": {
     "near": "^자작마루$"
    },
    "en": {
     "n": "Birch bark",
-    "d": "White bark from the birch trees that gave Jajak Maru its name."
+    "d": "White bark from the birch trees that gave Jajak Maru its name.",
+    "h": "The old hall named after a white-barked tree"
    }
   },
   {
@@ -297,12 +307,14 @@
    "icon": "🎹",
    "n": "피아노 건반 하나",
    "d": "피아노를 닮은 음악관에서 굴러 나온 건반 하나.",
+   "h": "건물 생김새가 피아노를 닮은 곳 근처",
    "at": {
     "near": "^음악관$"
    },
    "en": {
     "n": "A piano key",
-    "d": "One key that rolled out of the piano shaped Music Hall."
+    "d": "One key that rolled out of the piano shaped Music Hall.",
+    "h": "Near the building shaped like a piano"
    }
   },
   {
@@ -310,12 +322,14 @@
    "icon": "🎬",
    "n": "촬영 슬레이트",
    "d": "법학관 근처 촬영 현장에서 떨어진 슬레이트.",
+   "h": "드라마 촬영이 잦은 상 받은 건물",
    "at": {
     "near": "^법학관$"
    },
    "en": {
     "n": "Clapperboard",
-    "d": "Dropped at a shoot near the Law School."
+    "d": "Dropped at a shoot near the Law School.",
+    "h": "The award-winning building where dramas often film"
    }
   },
   {
@@ -323,12 +337,14 @@
    "icon": "🏺",
    "n": "보루 토기 조각 모형",
    "d": "배봉산 보루 이야기를 기념한 토기 조각 모형.",
+   "h": "후문 너머 산길의 고구려 돌무더기",
    "at": {
     "area": "^배봉산보루$"
    },
    "en": {
     "n": "Fort pottery replica",
-    "d": "A replica shard in honor of the Baebongsan fort."
+    "d": "A replica shard in honor of the Baebongsan fort.",
+    "h": "Past the back gate, a Goguryeo stone mound on the trail"
    }
   },
   {
@@ -336,12 +352,14 @@
    "icon": "🍝",
    "n": "아느칸 식권",
    "d": "학생회관 2층 아느칸 양식 식권.",
+   "h": "1층 학식, 2층 양식이 있는 회관",
    "at": {
     "near": "^학생회관$"
    },
    "en": {
     "n": "Ahnukan meal ticket",
-    "d": "A ticket for the Western food counter on the Student Union second floor."
+    "d": "A ticket for the Western food counter on the Student Union second floor.",
+    "h": "The hall with a cafeteria downstairs and Western food upstairs"
    }
   },
   {
@@ -349,12 +367,14 @@
    "icon": "🌱",
    "n": "농업학교 호미",
    "d": "1918년 농업학교 시절을 떠올리게 하는 작은 호미. 온실은 아직 있다.",
+   "h": "농업학교 시절부터 남은 유리 온실",
    "at": {
     "near": "^자동화온실$"
    },
    "en": {
     "n": "Agricultural school hoe",
-    "d": "A little hoe from the 1918 farm school days. The greenhouse is still here."
+    "d": "A little hoe from the 1918 farm school days. The greenhouse is still here.",
+    "h": "A glass greenhouse left from the farm school days"
    }
   },
   {
@@ -362,12 +382,14 @@
    "icon": "⭐",
    "n": "U, Our Star 별",
    "d": "2019년 슬로건에서 떨어져 나온 작은 별.",
+   "h": "학교에서 가장 오래된 벽돌 건물",
    "at": {
     "near": "^경농관$"
    },
    "en": {
     "n": "U, Our Star badge",
-    "d": "A little star fallen from the 2019 slogan."
+    "d": "A little star fallen from the 2019 slogan.",
+    "h": "The oldest brick building on campus"
    }
   }
  ],
@@ -388,6 +410,10 @@
     "덕분에 나는 고깔모자 쓰고 축하만 받는 중이야. 시대를 잘 타고났지.",
     "음악관 잔디, 학생회관, 운동장까지 이어서 걸어 봐. 시대인 하루가 딱 그 길이야."
    ],
+   "after": [
+    "대운동장까지 다녀왔어? 내 생일 파티보다 네 산책이 더 길었네.",
+    "5월 중순 대동제 때 하늘못에 다시 와 봐. 생일자 던지기는 없어졌어도 물가는 여전히 북적여."
+   ],
    "en": {
     "n": "Haneulmot birthday kid",
     "role": "A junior surrounded by friends on their birthday",
@@ -396,6 +422,10 @@
      "This pond used to be called Baebongtang. There was a tradition of tossing the birthday person in, but it ended because it was dangerous.",
      "So I just get to wear a party hat and be celebrated. Born at the right time.",
      "Walk on to the Music Hall lawn, the Student Center and the field. That's a whole UOS day in one route."
+    ],
+    "after": [
+     "You went all the way to the Grand Field? Your walk lasted longer than my birthday party.",
+     "Come back to Haneulmot during the mid-May festival. Nobody gets thrown in anymore, but the pond is still packed."
     ]
    }
   },
@@ -467,6 +497,10 @@
     "1937년 벽돌 건물 셋이 2020년에 서울시 등록문화재가 됐어요. 박물관이랑 자작마루까지 같이 보면 좋아요.",
     "입구 근처에 작은 별 장식이 떨어져 있었어요. 2019년 슬로건에서 빠진 거래요."
    ],
+   "after": [
+    "100주년기념관까지 봤어요? 1937년 벽돌에서 2018년 유리창까지, 한 시간에 팔십 년을 걸은 셈이에요.",
+    "늦가을에 경농관을 다시 그려 보세요. 낙엽 쌓인 날 벽돌 색이 물감보다 진해요."
+   ],
    "en": {
     "n": "Brick architecture club member",
     "role": "A club member sketching Gyeongnonggwan with a field notebook",
@@ -475,6 +509,10 @@
      "It was reborn as a cultural space in 2013 and won the Seoul Architecture Award grand prize.",
      "Three 1937 brick buildings became Seoul registered heritage in 2020. See the museum and Jajakmaru along with it.",
      "There was a small star near the entrance. Apparently it fell off the 2019 slogan."
+    ],
+    "after": [
+     "You saw the Centennial Hall? From 1937 brick to 2018 glass, eighty years in an hour's walk.",
+     "Draw Gyeongnong Hall again in late autumn. With leaves piled up, the brick looks richer than any paint."
     ]
    }
   },
@@ -494,6 +532,10 @@
     "나무 기둥 세우고 흙 쌓고 겉을 돌로 마감했대요. 이웃 보루보다 작아도 성벽 아래가 잘 남았어요.",
     "근처에 토기 조각 모형이 하나 있을 거예요. 정상까지 가면 서울 동쪽이 한눈에 보여요."
    ],
+   "after": [
+    "정상까지 다녀왔어요? 보루 돌을 보고 나면 산이 그냥 동네 뒷산으로 안 보이죠.",
+    "해 뜰 무렵 올라가 보세요. 동네 지붕들이 하나씩 밝아지는 게 다 보여요."
+   ],
    "en": {
     "n": "Baebongsan walker",
     "role": "A neighbor who comes in through the back gate to climb the hill",
@@ -502,6 +544,10 @@
      "This is a Goguryeo fort, the first confirmed west of the Jungnangcheon stream.",
      "They set up wooden posts, piled earth and faced it with stone. Smaller than the neighboring forts, but the base of the wall survives well.",
      "There should be a model pottery shard nearby. Go up to the top and you can see all of eastern Seoul."
+    ],
+    "after": [
+     "You made it to the summit? After seeing the fort stones, it's not just a neighborhood hill anymore.",
+     "Try climbing at sunrise. You can watch the rooftops light up one by one."
     ]
    }
   }
