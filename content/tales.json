@@ -370,5 +370,140 @@
     "d": "A little star fallen from the 2019 slogan."
    }
   }
+ ],
+ "folks": [
+  {
+   "id": "birthday",
+   "icon": "🎂",
+   "n": "하늘못 생일 맞은 학생",
+   "role": "오늘 생일이라 친구들에게 둘러싸인 3학년",
+   "at": {
+    "area": "^하늘못$"
+   },
+   "trail": "baebongtang",
+   "find": "dryhat",
+   "lines": [
+    "나 오늘 생일이야! 근데 걱정 마, 안 젖어.",
+    "예전엔 이 연못 이름이 배봉탕이었대. 생일 맞은 사람을 물에 던지는 전통이 있었는데 위험해서 없어졌어.",
+    "덕분에 나는 고깔모자 쓰고 축하만 받는 중이야. 시대를 잘 타고났지.",
+    "음악관 잔디, 학생회관, 운동장까지 이어서 걸어 봐. 시대인 하루가 딱 그 길이야."
+   ],
+   "en": {
+    "n": "Haneulmot birthday kid",
+    "role": "A junior surrounded by friends on their birthday",
+    "lines": [
+     "It's my birthday! Don't worry, I'm not getting wet.",
+     "This pond used to be called Baebongtang. There was a tradition of tossing the birthday person in, but it ended because it was dangerous.",
+     "So I just get to wear a party hat and be celebrated. Born at the right time.",
+     "Walk on to the Music Hall lawn, the Student Center and the field. That's a whole UOS day in one route."
+    ]
+   }
+  },
+  {
+   "id": "irumaesuit",
+   "icon": "🦅",
+   "n": "이루매 인형탈 응원단",
+   "role": "대동제 날 어린 매 탈을 쓰고 무대 앞을 지키는 응원단원",
+   "at": {
+    "spot": "field",
+    "area": "^운동장$"
+   },
+   "lines": [
+    "안녕! 나는 이루매, 장산곶매의 어린 매야.",
+    "5월 중순엔 대동제, 10월쯤엔 동아리가 꾸미는 인향제. 둘 다 여기가 제일 시끄러워.",
+    "무대 소리가 강의실 창문까지 넘어간대. 수업 듣는 친구들한텐 조금 미안해.",
+    "본부 쪽에 깃털 하나 흘리고 왔는데, 보이면 기념으로 가져."
+   ],
+   "en": {
+    "n": "Irumae mascot cheerleader",
+    "role": "A cheer squad member in a young-falcon suit guarding the stage at the festival",
+    "lines": [
+     "Hi! I'm Irumae, the young falcon of Jangsangot.",
+     "Daedongje in mid-May, the club-run Inhyangje around October. Both times this is the loudest spot on campus.",
+     "They say the stage sound reaches the classroom windows. Sorry to everyone in class.",
+     "I dropped a feather over by the main office. If you see it, keep it."
+    ]
+   }
+  },
+  {
+   "id": "lunchline",
+   "icon": "🍝",
+   "n": "학생회관 점심 줄 새내기",
+   "role": "점심 시작 종이 울리면 바로 뛰어오는 1학년",
+   "at": {
+    "near": "^학생회관$"
+   },
+   "find": "ahnukan",
+   "lines": [
+    "1층 학식은 점심 시작하자마자 와야 줄이 짧아요. 그래서 저는 늘 뛰어요.",
+    "양식이 당기는 날엔 2층 아느칸으로 가요. 메뉴 고르는 재미가 있어요.",
+    "등록금이 반값이라 아낀 돈을 여기서 조금씩 쓰는 기분이에요. 오늘은 후식까지 먹었어요.",
+    "아느칸 식권 하나가 계단에 떨어져 있던데, 주인 못 찾으면 맛있게 쓰세요."
+   ],
+   "en": {
+    "n": "Student Center lunch rusher",
+    "role": "A freshman who sprints over as soon as lunch opens",
+    "lines": [
+     "The first-floor cafeteria line is short only right when lunch opens, so I always run.",
+     "On days I want Western food, I go up to Anukan on the second floor. Choosing is half the fun.",
+     "With half-price tuition, it feels like I spend the savings here a little at a time. Today I even got dessert.",
+     "There was an Anukan meal ticket on the stairs. If nobody claims it, enjoy it."
+    ]
+   }
+  },
+  {
+   "id": "archclub",
+   "icon": "🧱",
+   "n": "벽돌 건물 답사 동아리",
+   "role": "건축 답사 노트를 들고 경농관을 그리는 동아리 회원",
+   "at": {
+    "near": "^경농관$"
+   },
+   "trail": "brick1937",
+   "find": "ourstar",
+   "lines": [
+    "이 건물이 학교에서 가장 오래됐어요. 학교가 1937년에 전농동으로 옮겨 오면서 지었죠.",
+    "2013년에 문화 공간으로 다시 태어나서 서울시 건축상 최우수상도 받았어요.",
+    "1937년 벽돌 건물 셋이 2020년에 서울시 등록문화재가 됐어요. 박물관이랑 자작마루까지 같이 보면 좋아요.",
+    "입구 근처에 작은 별 장식이 떨어져 있었어요. 2019년 슬로건에서 빠진 거래요."
+   ],
+   "en": {
+    "n": "Brick architecture club member",
+    "role": "A club member sketching Gyeongnonggwan with a field notebook",
+    "lines": [
+     "This is the oldest building on campus. It went up when the school moved to Jeonnong-dong in 1937.",
+     "It was reborn as a cultural space in 2013 and won the Seoul Architecture Award grand prize.",
+     "Three 1937 brick buildings became Seoul registered heritage in 2020. See the museum and Jajakmaru along with it.",
+     "There was a small star near the entrance. Apparently it fell off the 2019 slogan."
+    ]
+   }
+  },
+  {
+   "id": "baebongwalker",
+   "icon": "⛰️",
+   "n": "배봉산 산책 주민",
+   "role": "후문으로 들어와 산에 오르는 동네 주민",
+   "at": {
+    "area": "^배봉산보루$"
+   },
+   "trail": "goguryeo",
+   "find": "shard",
+   "lines": [
+    "후문 나서면 바로 오르막이라 학생들도 공강 때 많이 올라오더라고요.",
+    "여기가 고구려 보루예요. 중랑천 서쪽에서 처음 확인된 거래요.",
+    "나무 기둥 세우고 흙 쌓고 겉을 돌로 마감했대요. 이웃 보루보다 작아도 성벽 아래가 잘 남았어요.",
+    "근처에 토기 조각 모형이 하나 있을 거예요. 정상까지 가면 서울 동쪽이 한눈에 보여요."
+   ],
+   "en": {
+    "n": "Baebongsan walker",
+    "role": "A neighbor who comes in through the back gate to climb the hill",
+    "lines": [
+     "The climb starts right outside the back gate, so plenty of students come up between classes.",
+     "This is a Goguryeo fort, the first confirmed west of the Jungnangcheon stream.",
+     "They set up wooden posts, piled earth and faced it with stone. Smaller than the neighboring forts, but the base of the wall survives well.",
+     "There should be a model pottery shard nearby. Go up to the top and you can see all of eastern Seoul."
+    ]
+   }
+  }
  ]
 }
