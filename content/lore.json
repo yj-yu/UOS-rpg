@@ -14,7 +14,11 @@
   {"t": "옛 이름이 서울농업대학이었대요. 그래서 온실이 아직 있나 봐요.", "en": "The old name was Seoul Agricultural College. Maybe that's why there's still a greenhouse."},
   {"t": "서울에 있는데도 캠퍼스 안은 의외로 조용해서 놀랐어요.", "en": "It's in the middle of Seoul, yet the campus is surprisingly quiet."},
   {"t": "U, Our Star라는 슬로건, 친구들이랑 말장난으로 자주 써요.", "en": "We use the slogan 'U, Our Star' for puns all the time."},
-  {"t": "공강 땐 배봉산 보루까지 올라가 보세요. 서울 동쪽이 한눈에 보여요.", "en": "On a free period, climb up to the Baebongsan fort site. You can see all of east Seoul."}
+  {"t": "공강 땐 배봉산 보루까지 올라가 보세요. 서울 동쪽이 한눈에 보여요.", "en": "On a free period, climb up to the Baebongsan fort site. You can see all of east Seoul."},
+  {"t": "정문이 예전엔 6m였대요. 지금처럼 넓어서 다행이에요, 등교 시간엔 그래도 좁지만요.", "en": "The main gate used to be 6 m wide. Glad it's wider now, though it still feels narrow at 9 a.m."},
+  {"t": "청량리역에서 정문까지 1km쯤이에요. 걸어오면 딱 잠이 깨는 거리예요.", "en": "It's about 1 km from Cheongnyangni Station to the gate. Just far enough to wake up on foot."},
+  {"t": "서울시가 세운 학교라 그런지 수업에 서울 이야기가 자주 나와요. 동네가 교과서예요.", "en": "Since the city founded the school, Seoul itself comes up in class a lot. The neighborhood is the textbook."},
+  {"t": "겨울 배봉산 둘레길은 눈 덮이면 조용해요. 시험 끝나고 걷기 좋아요.", "en": "The Baebongsan trail goes quiet under snow in winter. Perfect after finals."}
  ],
  "near": [
   {"rx": "자작마루", "t": "자작마루는 1937년에 지은 옛 강당이래요. 안에 들어가면 나무 냄새가 나요.", "en": "Jajak Maru is the old auditorium from 1937. It smells of wood inside."},
@@ -23,7 +27,20 @@
   {"rx": "100주년", "t": "100주년 기념관은 개교 100년째에 열었어요. 저는 101년째에 입학했고요.", "en": "Centennial Hall opened in the school's 100th year. I enrolled in the 101st."},
   {"rx": "중앙도서관", "t": "중앙도서관 창가에 앉으면 배봉산 쪽 나무가 보여서 눈이 덜 피곤해요.", "en": "From the window seats in the Central Library you can see the trees toward Baebongsan. Easier on the eyes."},
   {"rx": "대강당", "t": "대강당 행사 있는 날은 정문부터 사람이 줄을 서요.", "en": "On days with an event in the main auditorium, the line starts at the main gate."},
-  {"rx": "배봉관", "t": "배봉관이라는 이름, 바로 옆 산에서 따온 거겠죠?", "en": "Baebong Hall must be named after the hill right next to it, right?"}
+  {"rx": "배봉관", "t": "배봉관이라는 이름, 바로 옆 산에서 따온 거겠죠?", "en": "Baebong Hall must be named after the hill right next to it, right?"},
+  {"rx": "^법학관$", "t": "법학관 열람실 앞을 지날 땐 발소리도 줄여요. 다들 판례랑 씨름 중이에요.", "en": "Passing the law building reading room, I soften my steps. Everyone's wrestling with case law."},
+  {"rx": "정보기술관", "t": "정보기술관 실습실은 마감 전날 키보드 소리로 가득해요.", "en": "The night before a deadline, the IT building lab is all keyboard clatter."},
+  {"rx": "건설공학관|건축구조실험동", "t": "구조실험동에선 기둥이 언제 부러지나 다 같이 숨죽이고 지켜봐요.", "en": "In the structures lab everyone holds their breath to see when the column breaks."},
+  {"rx": "자연과학관", "t": "자연과학관 식당은 실험 끝난 사람들로 붐벼요. 가운 입은 채로 줄 서기도 해요.", "en": "The science building cafeteria fills with people fresh out of lab, some still in their coats."},
+  {"rx": "인문학관", "t": "인문학관 벤치에선 서울의 옛 지도를 펼쳐 놓고 이야기하는 사람들을 봐요.", "en": "On the humanities building bench, people spread out old maps of Seoul and talk."},
+  {"rx": "음악관", "t": "음악관 연습실 창문 너머로 같은 소절이 백 번쯤 반복돼요. 그러다 어느 순간 완벽해져요.", "en": "The same phrase repeats a hundred times through the music building window, until suddenly it's perfect."},
+  {"rx": "조형관", "t": "조형관 작업실 앞엔 모형 재료가 산처럼 쌓여 있어요. 도시를 통째로 만드는 중이래요.", "en": "Model materials pile up outside the design studios. They're building a whole city."},
+  {"rx": "^학생식당$|^학생회관$", "t": "학생식당 메뉴는 싸고 든든해서 시험 기간엔 줄이 정문까지 갈 것 같아요.", "en": "The cafeteria is cheap and filling, so in exam season the line feels like it reaches the gate."},
+  {"rx": "^생활관$|국제학사", "t": "생활관 엘리베이터에서 여러 나라 말로 아침 인사를 해요.", "en": "In the dorm elevator, good mornings come in several languages."},
+  {"rx": "하늘못", "t": "하늘못에 하늘이 비치는 날은 이름이 왜 하늘못인지 알 것 같아요.", "en": "On days the sky reflects in Haneulmot, the name makes perfect sense."},
+  {"rx": "^운동장$", "t": "대동제 무대가 서는 운동장은 밤이면 서울에서 제일 시끄러운 곳이 돼요.", "en": "When the festival stage goes up on the field, it becomes the loudest spot in Seoul at night."},
+  {"rx": "웰니스센터|^체육관$", "t": "웰니스센터에서 땀 흘리고 나면 배봉산 오를 힘이 생겨요.", "en": "After a workout at the wellness center, I've got the energy to climb Baebongsan."},
+  {"rx": "미디어관", "t": "미디어관 편집실에서 밤새 영상 자르는 친구가 있어요. 커피가 장비예요.", "en": "A friend edits video all night in the media building. Coffee is part of the gear."}
  ]
 ,
  "seasons": [
