@@ -1,0 +1,374 @@
+{
+ "note": "학교 이야기 길과 명물 찾기(campus-tales.js). 공개 자료로 확인한 내용만, 실존 인물 이름 금지. 출처 docs/CONTENT.md 「이야기 길」.",
+ "trails": [
+  {
+   "id": "brick1937",
+   "icon": "🧱",
+   "n": "1937년 벽돌 건물 산책",
+   "intro": "1918년 농업학교로 시작한 학교는 1937년 전농동으로 옮겨 오며 붉은 벽돌 건물 세 채를 지었다. 그 셋은 2020년 서울시 등록문화재가 되었다. 정문 쪽 벽돌길부터 걸어 보자.",
+   "xp": 80,
+   "steps": [
+    {
+     "at": {
+      "near": "^경농관$"
+     },
+     "n": "경농관",
+     "t": "학교에서 가장 오래된 건물. 이름은 옛 경성공립농업학교 본관에서 왔다고 한다. 2013년 문화 공간으로 다시 태어나 서울시 건축상 최우수상을 받았다.",
+     "en": {
+      "n": "Gyeongnong Hall",
+      "t": "The oldest building on campus, named after the main hall of the old Gyeongseong Public Agricultural School. Reborn as a cultural space in 2013, it won the top prize at the Seoul Architecture Awards."
+     }
+    },
+    {
+     "at": {
+      "near": "^서울시립대학교박물관$"
+     },
+     "n": "박물관",
+     "t": "1937년 교사로 지은 건물이 1984년 9월부터 박물관이다. 관람은 무료라서 공강 한 시간이면 학교 100년을 공짜로 둘러볼 수 있다.",
+     "en": {
+      "n": "University of Seoul Museum",
+      "t": "Built as a school building in 1937, it has been the museum since September 1984. Admission is free, so a free period is enough for a hundred years of school history at no cost."
+     }
+    },
+    {
+     "at": {
+      "near": "^자작마루$"
+     },
+     "n": "자작마루",
+     "t": "옛 강당. 2001년 고쳐 지으며 이름을 공모했고, '자작나무가 있는 마루'라는 뜻의 이름이 뽑혔다.",
+     "en": {
+      "n": "Jajak Maru",
+      "t": "The old auditorium. When it was rebuilt in 2001 the school held a naming contest, and the winner meant 'a hall with birch trees'."
+     }
+    },
+    {
+     "at": {
+      "near": "^100주년 기념관$"
+     },
+     "n": "100주년기념관",
+     "t": "개교 100주년인 2018년에 문을 열었다. 정문 시계탑에서 가장 먼저 보이는 건물이라, 캠퍼스 투어 온 중고등학생들이 여기서 제일 오래 머문다.",
+     "en": {
+      "n": "Centennial Hall",
+      "t": "Opened in 2018, the school's hundredth year. It's the first building you see from the main gate clock tower, so visiting high schoolers on campus tours linger here longest."
+     }
+    }
+   ],
+   "quiz": {
+    "q": "자작마루라는 이름은 어떻게 정해졌을까요?",
+    "o": [
+     "2001년 이름 공모",
+     "건물을 지은 해의 별명",
+     "옛 농장의 이름"
+    ],
+    "a": 0,
+    "en": {
+     "q": "How did Jajak Maru get its name?",
+     "o": [
+      "A naming contest in 2001",
+      "A nickname from the year it was built",
+      "The name of an old farm"
+     ]
+    }
+   },
+   "en": {
+    "n": "The 1937 Brick Walk",
+    "intro": "Founded as an agricultural school in 1918, the school moved to Jeonnong-dong in 1937 and built three red brick buildings. All three became Seoul registered heritage in 2020. Start from the brick path by the main gate."
+   }
+  },
+  {
+   "id": "baebongtang",
+   "icon": "💧",
+   "n": "배봉탕에서 대동제까지",
+   "intro": "중앙도서관 앞 연못 하늘못은 예전엔 배봉탕이라 불렸다. 연인들의 산책길이자 생일 맞은 친구가 물에 빠지던 곳. 시대인의 하루를 따라가 보자.",
+   "xp": 70,
+   "steps": [
+    {
+     "at": {
+      "area": "^하늘못$",
+      "spot": "pond"
+     },
+     "n": "하늘못",
+     "t": "예전 이름은 배봉탕. 생일 맞은 학생을 연못에 던지는 전통이 있었는데 위험해서 사라졌다. 지금 생일자는 젖지 않고 축하만 받는다.",
+     "en": {
+      "n": "Haneul Pond",
+      "t": "It used to be called Baebongtang. There was a tradition of tossing birthday students into the pond, but it was dropped as too dangerous. Birthday people now get the cheers and stay dry."
+     }
+    },
+    {
+     "at": {
+      "near": "^음악관$"
+     },
+     "n": "음악관",
+     "t": "건물 생김새가 피아노를 닮았다. 앞 잔디밭은 볕 좋은 날이면 누워 쉬는 사람들 차지다.",
+     "en": {
+      "n": "Music Hall",
+      "t": "The building looks like a piano. On sunny days the lawn in front belongs to people lying around."
+     }
+    },
+    {
+     "at": {
+      "near": "^학생회관$"
+     },
+     "n": "학생회관",
+     "t": "1층 학식은 점심 시작하자마자 가야 줄이 짧고, 2층 아느칸은 양식을 낸다. 반값 등록금으로 아낀 돈이 여기서 조금씩 쓰인다.",
+     "en": {
+      "n": "Student Union",
+      "t": "Get to the first floor cafeteria the moment lunch opens to beat the line. Ahnukan on the second floor serves Western food. Money saved by half price tuition gets spent here a little at a time."
+     }
+    },
+    {
+     "at": {
+      "spot": "field",
+      "area": "^운동장$"
+     },
+     "n": "대운동장",
+     "t": "봄 대동제는 5월 중순, 동아리가 꾸미는 인향제는 10월쯤 열린다. 축제 날이면 무대 소리가 강의실 창문까지 넘어온다.",
+     "en": {
+      "n": "Main Field",
+      "t": "The spring Daedongje comes in mid May, and the club run Inhyangje around October. On festival days the stage sound drifts all the way into classrooms."
+     }
+    }
+   ],
+   "quiz": {
+    "q": "하늘못의 예전 별명은?",
+    "o": [
+     "배봉탕",
+     "전농호",
+     "시립바다"
+    ],
+    "a": 0,
+    "en": {
+     "q": "What was Haneul Pond's old nickname?",
+     "o": [
+      "Baebongtang",
+      "Jeonnong Lake",
+      "The City Sea"
+     ]
+    }
+   },
+   "en": {
+    "n": "From Baebongtang to the Festival",
+    "intro": "Haneul Pond in front of the Central Library used to be called Baebongtang. It was a stroll for couples and the place birthday friends got dunked. Follow a day in the life of a Sidaein."
+   }
+  },
+  {
+   "id": "goguryeo",
+   "icon": "⛰️",
+   "n": "후문 넘어 고구려 보루",
+   "intro": "캠퍼스 동쪽은 해발 110미터 배봉산으로 이어진다. 정상엔 중랑천 서쪽에서 처음 확인된 고구려 보루가 있다. 촬영지 구경부터 시작해 산까지 올라 보자.",
+   "xp": 60,
+   "steps": [
+    {
+     "at": {
+      "near": "^법학관$"
+     },
+     "n": "법학관",
+     "t": "공공 건축상을 받은 건물. 교정이 드라마와 영화 촬영지로 자주 쓰여서, 이 근처에서 촬영 현장을 마주쳤다는 이야기가 심심찮게 들린다.",
+     "en": {
+      "n": "Law School",
+      "t": "A building that won a public architecture award. The campus is a popular film and drama set, and stories of stumbling onto a shoot near here come up often."
+     }
+    },
+    {
+     "at": {
+      "spot": "backgate"
+     },
+     "n": "후문",
+     "t": "후문을 나서면 바로 배봉산 오르막이다. 공강 시간에 다녀오기 딱 좋은 높이다.",
+     "en": {
+      "n": "Back Gate",
+      "t": "Step out the back gate and you're on the Baebongsan slope. It's just the right height for a trip between classes."
+     }
+    },
+    {
+     "at": {
+      "area": "^배봉산보루$"
+     },
+     "n": "배봉산 보루",
+     "t": "나무 기둥을 세워 흙을 쌓고 겉을 돌로 마감한 고구려식 보루. 이웃 보루들보다 작지만 성벽 아랫부분이 잘 남아 서울시 기념물이 되었다.",
+     "en": {
+      "n": "Baebongsan Fort",
+      "t": "A Goguryeo style fort: timber posts, packed earth, a stone outer face. Smaller than its neighbors, but its wall base survived well enough to make it a Seoul monument."
+     }
+    },
+    {
+     "at": {
+      "spot": "peak"
+     },
+     "n": "배봉산 정상",
+     "t": "이름 유래엔 두 이야기가 있다. 옛 임금이 아버지 무덤 쪽을 향해 절했다는 이야기, 산 모양이 도성을 향해 절하는 듯하다는 이야기. 정상에선 서울 동쪽이 한눈에 들어온다.",
+     "en": {
+      "n": "Baebongsan summit",
+      "t": "There are two stories behind the name, which means 'bowing peak'. One says a king bowed from here toward his father's tomb, the other that the mountain itself seems to bow toward the capital. Eastern Seoul spreads out below."
+     }
+    }
+   ],
+   "quiz": {
+    "q": "배봉산 정상의 보루는 어느 나라 것일까요?",
+    "o": [
+     "고구려",
+     "신라",
+     "조선"
+    ],
+    "a": 0,
+    "en": {
+     "q": "Which kingdom built the fort on Baebongsan?",
+     "o": [
+      "Goguryeo",
+      "Silla",
+      "Joseon"
+     ]
+    }
+   },
+   "en": {
+    "n": "Through the Back Gate to a Goguryeo Fort",
+    "intro": "East of campus rises Baebongsan, 110 meters high. At the top is the first Goguryeo fort found west of the Jungnangcheon stream. Start with a film set and climb the hill."
+   }
+  }
+ ],
+ "finds": [
+  {
+   "id": "irumae",
+   "icon": "🪶",
+   "n": "이루매 깃털",
+   "d": "상징 새 장산곶매의 어린 매, 마스코트 이루매가 떨어뜨린 갈색 깃털.",
+   "at": {
+    "near": "^대학본부$"
+   },
+   "en": {
+    "n": "Irumae feather",
+    "d": "A brown feather dropped by Irumae, the young Jangsan-got hawk mascot."
+   }
+  },
+  {
+   "id": "dryhat",
+   "icon": "🎂",
+   "n": "젖지 않은 생일 고깔",
+   "d": "배봉탕에 던지던 전통이 사라진 덕에 멀쩡히 남은 생일 고깔.",
+   "at": {
+    "area": "^하늘못$"
+   },
+   "en": {
+    "n": "Dry birthday hat",
+    "d": "A party hat that stayed dry now that nobody gets tossed into the pond."
+   }
+  },
+  {
+   "id": "receipt",
+   "icon": "🧾",
+   "n": "반값 등록금 고지서",
+   "d": "2012년 전국 대학 가운데 처음 반값 등록금을 시작한 학교의 고지서.",
+   "at": {
+    "near": "^대학본부$"
+   },
+   "en": {
+    "n": "Half tuition bill",
+    "d": "A bill from the first university in Korea to halve tuition, starting in 2012."
+   }
+  },
+  {
+   "id": "clocktower",
+   "icon": "🕰️",
+   "n": "정문 시계탑 열쇠고리",
+   "d": "100주년기념관이 제일 먼저 보이는 정문 시계탑 모양 열쇠고리.",
+   "at": {
+    "near": "^100주년 기념관$"
+   },
+   "en": {
+    "n": "Clock tower keyring",
+    "d": "A keyring shaped like the main gate clock tower, right across from Centennial Hall."
+   }
+  },
+  {
+   "id": "birch",
+   "icon": "🌳",
+   "n": "자작나무 껍질",
+   "d": "자작마루 이름이 된 자작나무의 하얀 껍질.",
+   "at": {
+    "near": "^자작마루$"
+   },
+   "en": {
+    "n": "Birch bark",
+    "d": "White bark from the birch trees that gave Jajak Maru its name."
+   }
+  },
+  {
+   "id": "pianokey",
+   "icon": "🎹",
+   "n": "피아노 건반 하나",
+   "d": "피아노를 닮은 음악관에서 굴러 나온 건반 하나.",
+   "at": {
+    "near": "^음악관$"
+   },
+   "en": {
+    "n": "A piano key",
+    "d": "One key that rolled out of the piano shaped Music Hall."
+   }
+  },
+  {
+   "id": "slate",
+   "icon": "🎬",
+   "n": "촬영 슬레이트",
+   "d": "법학관 근처 촬영 현장에서 떨어진 슬레이트.",
+   "at": {
+    "near": "^법학관$"
+   },
+   "en": {
+    "n": "Clapperboard",
+    "d": "Dropped at a shoot near the Law School."
+   }
+  },
+  {
+   "id": "shard",
+   "icon": "🏺",
+   "n": "보루 토기 조각 모형",
+   "d": "배봉산 보루 이야기를 기념한 토기 조각 모형.",
+   "at": {
+    "area": "^배봉산보루$"
+   },
+   "en": {
+    "n": "Fort pottery replica",
+    "d": "A replica shard in honor of the Baebongsan fort."
+   }
+  },
+  {
+   "id": "ahnukan",
+   "icon": "🍝",
+   "n": "아느칸 식권",
+   "d": "학생회관 2층 아느칸 양식 식권.",
+   "at": {
+    "near": "^학생회관$"
+   },
+   "en": {
+    "n": "Ahnukan meal ticket",
+    "d": "A ticket for the Western food counter on the Student Union second floor."
+   }
+  },
+  {
+   "id": "hoe",
+   "icon": "🌱",
+   "n": "농업학교 호미",
+   "d": "1918년 농업학교 시절을 떠올리게 하는 작은 호미. 온실은 아직 있다.",
+   "at": {
+    "near": "^자동화온실$"
+   },
+   "en": {
+    "n": "Agricultural school hoe",
+    "d": "A little hoe from the 1918 farm school days. The greenhouse is still here."
+   }
+  },
+  {
+   "id": "ourstar",
+   "icon": "⭐",
+   "n": "U, Our Star 별",
+   "d": "2019년 슬로건에서 떨어져 나온 작은 별.",
+   "at": {
+    "near": "^경농관$"
+   },
+   "en": {
+    "n": "U, Our Star badge",
+    "d": "A little star fallen from the 2019 slogan."
+   }
+  }
+ ]
+}
