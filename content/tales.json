@@ -505,5 +505,48 @@
     ]
    }
   }
+ ],
+ "clubs": [
+  {
+   "n": "중앙 락 밴드 동아리 ZEPHANIAH",
+   "d": "대동제 무대에 오르는 중앙 락 밴드. 합주실 문틈으로 드럼 소리가 먼저 새어 나온다.",
+   "en": {
+    "n": "ZEPHANIAH, central rock band club",
+    "d": "The central rock band that plays the spring festival stage. You hear the drums through the practice room door before you see anyone."
+   }
+  },
+  {
+   "n": "중앙 농구 동아리 SCUBA",
+   "d": "이름은 잠수 같지만 농구 동아리다. 저녁마다 체육관에서 3대3 한 판.",
+   "en": {
+    "n": "SCUBA, central basketball club",
+    "d": "The name sounds like diving, but this is basketball. A round of three on three in the gym every evening."
+   }
+  },
+  {
+   "n": "사진 동아리 눈동자",
+   "d": "디지털과 필름을 다 찍는다. 이번 출사는 해 질 녘 배봉산 쪽.",
+   "en": {
+    "n": "Nundongja photography club",
+    "d": "They shoot both digital and film. This week's photo walk heads toward Baebongsan at sunset."
+   }
+  },
+  {
+   "n": "보드게임 동아리 AVALON",
+   "d": "천막 탁자에 카드가 펼쳐져 있다. 처음 온 사람에게 규칙부터 천천히 알려 준다.",
+   "en": {
+    "n": "AVALON board game club",
+    "d": "Cards are already spread across the table. Newcomers get the rules explained slowly, one step at a time."
+   }
+  },
+  {
+   "n": "천체관측 동아리 UOStar",
+   "d": "망원경을 들고 옥상에 오른다. 도시 불빛 사이로 목성 띠를 찾는 밤.",
+   "en": {
+    "n": "UOStar astronomy club",
+    "d": "They carry telescopes up to the rooftop and hunt for Jupiter's bands between the city lights."
+   }
+  },
+  null
  ]
 }
