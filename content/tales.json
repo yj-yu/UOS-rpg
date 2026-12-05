@@ -224,6 +224,80 @@
     "n": "Through the Back Gate to a Goguryeo Fort",
     "intro": "East of campus rises Baebongsan, 110 meters high. At the top is the first Goguryeo fort found west of the Jungnangcheon stream. Start with a film set and climb the hill."
    }
+  },
+  {
+   "id": "jeonnong",
+   "icon": "🌾",
+   "n": "임금의 밭, 전농동 이름 따라",
+   "intro": "학교가 있는 전농동은 조선 임금이 몸소 밭을 갈던 땅에서 이름을 얻었다. 농업학교로 시작한 학교도 이름을 여러 번 바꾸며 이 동네와 함께 컸다. 동네 이름에서 학교 이름까지 걸어 보자.",
+   "xp": 60,
+   "steps": [
+    {
+     "at": {
+      "near": "^전농관$"
+     },
+     "n": "전농관",
+     "t": "전농은 조선 임금이 한 해 농사를 시작하며 몸소 밭을 갈던 땅, 적전의 다른 이름이다. 그래서 이 동네가 전농리였고, 건물 이름도 동네에서 왔다.",
+     "en": {
+      "n": "Jeonnong Hall",
+      "t": "Jeonnong was another name for the royal field where Joseon kings plowed in person to open the farming year. The neighborhood was called Jeonnong-ri after it, and this hall takes its name from the neighborhood."
+     }
+    },
+    {
+     "at": {
+      "near": "^자동화온실$"
+     },
+     "n": "자동화온실",
+     "t": "학교는 1918년 5월 경성공립농업학교로 문을 열었다. 1950년 2년제 서울농업초급대학, 1956년 4년제 서울농업대학이 됐다. 임금의 밭 동네에 농업학교라니, 이름값을 한 셈이다.",
+     "en": {
+      "n": "Automated Greenhouse",
+      "t": "The school opened in May 1918 as Gyeongseong Public Agricultural School. It became the two-year Seoul Agricultural Junior College in 1950 and the four-year Seoul Agricultural College in 1956. A farm school in the king's-field neighborhood: the name fit."
+     }
+    },
+    {
+     "at": {
+      "near": "^과학기술관$"
+     },
+     "n": "과학기술관",
+     "t": "1973년 12월 학교는 서울산업대학으로 바뀌었다. 서울이 공장과 도로를 빠르게 늘리던 때라, 밭 대신 도시를 가르치는 학교가 되어 갔다.",
+     "en": {
+      "n": "Science and Technology Hall",
+      "t": "In December 1973 the school became Seoul Industrial College. Seoul was adding factories and roads fast, and the school turned from teaching fields to teaching the city."
+     }
+    },
+    {
+     "at": {
+      "near": "^대학본부$"
+     },
+     "n": "대학본부",
+     "t": "1981년 서울시립대학, 1987년 3월 종합대학 서울시립대학교가 됐다. 동네 이름도 바뀌어 왔다. 1936년 경성부에 들며 전농정이 됐다가 1946년 10월 다시 전농동이 됐다.",
+     "en": {
+      "n": "University Headquarters",
+      "t": "It became Seoul City College in 1981 and the University of Seoul in March 1987. The neighborhood changed names too: it became Jeonnong-jeong when it joined Gyeongseong in 1936, and Jeonnong-dong again in October 1946."
+     }
+    }
+   ],
+   "quiz": {
+    "q": "전농동이라는 이름은 무엇에서 왔을까요?",
+    "o": [
+     "임금이 몸소 갈던 밭",
+     "농업학교",
+     "옛 개울 이름"
+    ],
+    "a": 0,
+    "en": {
+     "q": "Where does the name Jeonnong-dong come from?",
+     "o": [
+      "A field the king plowed himself",
+      "The agricultural school",
+      "An old stream name"
+     ]
+    }
+   },
+   "en": {
+    "n": "The King's Field: Following the Name Jeonnong",
+    "intro": "Jeonnong-dong is named after land where Joseon kings plowed in person. The school, which began as a farm school, changed its name several times as it grew up with the neighborhood. Walk from the neighborhood's name to the school's."
+   }
   }
  ],
  "finds": [
