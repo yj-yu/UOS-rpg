@@ -298,6 +298,69 @@
     "n": "The King's Field: Following the Name Jeonnong",
     "intro": "Jeonnong-dong is named after land where Joseon kings plowed in person. The school, which began as a farm school, changed its name several times as it grew up with the neighborhood. Walk from the neighborhood's name to the school's."
    }
+  },
+  {
+   "id": "hoemyo",
+   "icon": "🪦",
+   "n": "회기동 이름이 된 무덤",
+   "xp": 60,
+   "intro": "학교 북쪽 회기역 동네의 이름은 오백 년 전 한 무덤에서 왔다. 정문에서 회기역 쪽으로 걸으며 그 무덤이 겪은 일을 따라가 보자.",
+   "steps": [
+    {
+     "at": {
+      "spot": "gate"
+     },
+     "n": "정문",
+     "t": "북쪽 이웃 동네 회기동의 이름은 회묘 터에서 왔다. 회묘는 성종의 왕비였다가 1479년 쫓겨나고 1482년 사약을 받은 윤씨의 무덤이다. 1496년 아들 연산군이 무덤을 고쳐 짓고 회묘라 이름 붙였다.",
+     "en": {
+      "n": "Main Gate",
+      "t": "Hoegi-dong, the neighborhood to the north, takes its name from the site of Hoemyo. It was the tomb of Lady Yun, King Seongjong's queen, who was deposed in 1479 and given poison in 1482. In 1496 her son, King Yeonsangun, rebuilt the tomb and named it Hoemyo."
+     }
+    },
+    {
+     "at": {
+      "area": "^회기역 하트리움$"
+     },
+     "n": "회기역 앞",
+     "t": "회기역 이름도 이 동네에서 땄다. 1504년 갑자사화 뒤 무덤은 왕릉인 회릉으로 높아졌지만, 1506년 중종반정으로 연산군이 물러나자 다시 회묘로 내려앉았다.",
+     "en": {
+      "n": "Near Hoegi Station",
+      "t": "Hoegi Station is named after the neighborhood too. After the 1504 purge the tomb was raised to a royal tomb, Hoereung, but when Yeonsangun was overthrown in 1506 it went back to being Hoemyo."
+     }
+    },
+    {
+     "at": {
+      "near": "^서울시립대학교박물관$"
+     },
+     "n": "서울시립대학교박물관",
+     "t": "무덤은 1969년 10월 경기도 고양 서삼릉으로 옮겨 갔다. 옛 자리에는 지금 이웃 대학의 병원이 서 있고, 풀숲에 표석만 남았다.",
+     "en": {
+      "n": "University of Seoul Museum",
+      "t": "In October 1969 the tomb was moved to Seosamneung in Goyang, Gyeonggi Province. A neighboring university's hospital now stands on the old site, with only a marker stone left in the grass."
+     }
+    }
+   ],
+   "quiz": {
+    "q": "회묘는 1969년 어디로 옮겨 갔을까?",
+    "o": [
+     "고양 서삼릉",
+     "구리 동구릉",
+     "강남 선릉"
+    ],
+    "a": 0,
+    "en": {
+     "q": "Where was Hoemyo moved in 1969?",
+     "o": [
+      "Seosamneung, Goyang",
+      "Donggureung, Guri",
+      "Seolleung, Gangnam"
+     ]
+    }
+   },
+   "en": {
+    "n": "The Tomb That Named Hoegi",
+    "intro": "The name of Hoegi, the neighborhood north of campus, comes from a tomb built five hundred years ago. Walk from the main gate toward Hoegi Station and follow what happened to it."
+   }
   }
  ],
  "finds": [
