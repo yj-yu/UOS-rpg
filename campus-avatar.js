@@ -11,7 +11,8 @@
  "use strict";
  const K=window.KRPG, T=window.THREE, L=(ko,en)=>window.I18N?.L(ko,en)||ko;
  if(!K||!T?.GLTFLoader)return;
- const ROOT=new URL("./avatar-assets/",document.currentScript.src);
+ const SCRIPT_URL=new URL(document.currentScript.src), ROOT=new URL("./avatar-assets/",SCRIPT_URL);
+ const ASSET_VERSION=SCRIPT_URL.searchParams.get("v");
  // 같은 주소(github.io)를 쓰는 다른 세계와 저장을 나누려면 SCHOOL.avatar.key
  const KEY=window.SCHOOL?.avatar?.key||"etaverse.avatar.v1", INTRO=KEY==="etaverse.avatar.v1"?"etaverse.avatar.intro":KEY+".intro";
  const PARTS=["head","top","legs","feet"], COLORS=["hair","top","bottom","shoes","skin"];
@@ -33,7 +34,7 @@
  const V=(x,y,z)=>new T.Vector3(x,y??x,z??x);
  const PROP=qs.get("avatarprop")==="real"?null:[[/^Head$/,V(1.28)],[/^UpperLeg[LR]$/,V(1.1,.95,1.1)],[/^UpperArm[LR]$/,V(1.12,1,1.12)]];
  const reshape=inst=>{for(const [b,v] of inst.shape)b.scale.copy(v);};
- const tick=(inst,dt)=>{inst.mixer.update(dt);reshape(inst);hatHair(inst);outerShell(inst);};
+ const tick=(inst,dt)=>{restoreSeat(inst);inst.mixer.update(dt);reshape(inst);hatHair(inst);outerShell(inst);};
 
  /* ---------- 목록 ---------- */
  const bodies=new Map(),parts=new Map(),presets=new Map();let order=[],everyday=null,unlocks={};
@@ -41,7 +42,12 @@
  const allOpen=new URLSearchParams(location.search).get("avatarall")==="1";
  const needOf=p=>unlocks[p?.outfit]||0, level=()=>K.rpg?.level?.()||1, locked=p=>!allOpen&&needOf(p)>level();
  let clipNames={idle:"Idle",walk:"Walk",run:"Run",interact:"Interact",death:"Death"};
- const url=f=>new URL(f,ROOT).href;
+ const url=f=>{
+  const asset=new URL(f,ROOT);
+  // Match the Pages script revision for bundled assets only; preserve custom URLs and explicit pins.
+  if(ASSET_VERSION&&asset.protocol===ROOT.protocol&&asset.origin===ROOT.origin&&asset.pathname.startsWith(ROOT.pathname)&&!asset.searchParams.has("v"))asset.searchParams.set("v",ASSET_VERSION);
+  return asset.href;
+ };
  function register(def={}){
   for(const [id,b] of Object.entries(def.bodies||{}))bodies.set(id,{id,...b,url:url(b.anims)});
   for(const p of def.parts||[]){if(!p.id||!p.file||!PARTS.includes(p.slot))continue;if(!parts.has(p.id))order.push(p.id);parts.set(p.id,{...p,url:url(p.file)});}
@@ -521,7 +527,7 @@
  }
  function release(inst){
   globalThis.KRPG?.avatarBake?.unbake(inst); // 구운 몸(campus-avatarbake.js)은 풀어서 돌려놓는다(옷장 미리보기가 같은 묶음을 다시 쓴다)
-  wearProps(inst,[]);inst.mixer.stopAllAction();inst.clip=null;inst.wrapper.removeFromParent();inst.wrapper.rotation.set(0,0,0);inst.wrapper.position.set(0,0,0); // 미리보기에서 돌린 각도가 남으면 다음에 입는 사람이 거꾸로 걷는다
+  restoreSeat(inst);wearProps(inst,[]);inst.mixer.stopAllAction();inst.clip=null;inst.wrapper.removeFromParent();inst.wrapper.rotation.set(0,0,0);inst.wrapper.position.set(0,0,0); // 미리보기에서 돌린 각도가 남으면 다음에 입는 사람이 거꾸로 걷는다
   // Cap the entire idle pool, not just each outfit. Random crowd combinations can otherwise retain hundreds of rigs.
   let idleCount=0;for(const [key,entries] of pool){if(entries.length)idleCount+=entries.length;else pool.delete(key);}
   const list=pool.get(inst.key)||[];if(list.length<4&&idleCount<24){list.push(inst);pool.set(inst.key,list);}
@@ -543,8 +549,19 @@
   bone.parent.getWorldQuaternion(qp);ax.applyQuaternion(qp.invert());
   bone.quaternion.premultiply(qa.setFromAxisAngle(ax.normalize(),angle));bone.updateMatrixWorld(true);
  }
+ // The mixer may skip writing constant quaternion samples. Remove our previous
+ // seating overlay before sampling another frame (or returning a rig to the pool).
+ function restoreSeat(inst){
+  const pose=inst.seatPose;if(!pose?.active)return;
+  for(const [bone,q] of pose.bones)bone.quaternion.copy(q);
+  pose.active=false;
+ }
  function sit(inst,s){
+  restoreSeat(inst);
   if(s<=.01)return;inst.wrapper.updateMatrixWorld(true);
+  const pose=inst.seatPose??={active:false,bones:["UpperLegL","LowerLegL","UpperLegR","LowerLegR"].map(name=>inst.bones[name]).filter(Boolean).map(bone=>[bone,new T.Quaternion()])};
+  for(const [bone,q] of pose.bones)q.copy(bone.quaternion);
+  pose.active=true;
   for(const side of ["L","R"]){bend(inst.bones["UpperLeg"+side],-1.5*s,inst);bend(inst.bones["LowerLeg"+side],1.55*s,inst);}
  }
  // 앉음 정도. 옛 인형은 다리 높이로, 새 인형(rigVersion 2, 다리 기본 높이 .75)은 두 허벅지가 함께 앞으로 들렸는지로 본다(걸을 때는 한쪽씩이라 0).
@@ -1014,10 +1031,10 @@
    if(stepFocus){const next=[...dialog.querySelectorAll("button.aw-step:not(:disabled)")].find(b=>b.getAttribute("aria-label")===stepFocus);next?.focus({preventScroll:true});}
   }
   function open(first){
-   if(dialog.open||!parts.size)return;
-   if(document.querySelector("dialog[open]"))return;
+   if(dialog.open||document.querySelector("dialog[open]"))return;
+   if(!initialWardrobeReady(first))return;
    P.clearInput?.();K.dock?.close?.();K.closeCard?.();
-   const restored=finishWardrobe(),base=restored||profile;
+   const restored=finishWardrobe(),base=restored||profile||initialProfile;
    before=base?structuredClone(base):null;draft=normalize(base||{});styleBefore=K.style?.state?Object.fromEntries(SSL.map(sl=>[sl,K.style.state[sl]||""])):null;
    // 캐릭터 얼굴이 보이게 카메라를 앞으로 돌린다(닫으면 원래대로)
    camBefore={yaw:P.cam.yaw,dist:P.cam.dist};
@@ -1041,15 +1058,36 @@
    firstRun=false;try{localStorage.setItem(INTRO,"1");}catch(_){}open(true);
   }
 
-  const school=window.SCHOOL?.avatar;
-  pending=fetch(url("manifest.json")).then(r=>{if(!r.ok)throw Error("manifest "+r.status);return r.json();}).then(m=>{
-   clipNames={...clipNames,...m.clips};everyday=school?.everyday||m.everyday||null;unlocks={...(m.unlocks||{}),...(school?.unlocks||{})};
-   register(m);if(school?.replacePresets)presets.clear();if(school)register(school);
-   for(const [k,v] of Object.entries(school?.swatch||{}))if(Array.isArray(v)&&SWATCH[k])SWATCH[k]=v;
-   if(!parts.size||!bodies.size)throw Error("no character parts");
-   let saved=null;try{saved=JSON.parse(localStorage.getItem(KEY));}catch(_){}
-   const st=!saved&&school?.start&&presets.get(school.start),first=normalize(saved||(st?{...st,preset:st.id}:null));if(!saved){first.colors={...(st?.colors||{}),...first.colors};first.colors.hair=first.colors.hair||BLACK_HAIR;}
-   return wear(first);
-  }).catch(e=>{status="failed";error=String(e.message||e);console.warn("Avatar fallback:",error);return false;});
+  // Like KAIST, retry the initial assets on an explicit wardrobe request.
+  // Never start another request while the first is still pending.
+  let initialProfile=null,initialModelRetry=false;
+  function initialWardrobeReady(first){
+   if(player&&parts.size)return true;
+   if(!first){
+    if(status==="failed"){
+     // A permanently unavailable saved GLB must not lock the player out of alternate clothes.
+     if(initialProfile&&initialModelRetry&&parts.size&&bodies.size)return true;
+     if(initialProfile)initialModelRetry=true;
+     loadInitialAvatar();
+    }
+    K.toast?.(L("캐릭터를 불러오는 중입니다. 완료 후 꾸미기를 다시 열어 주세요.","Loading character. Open Wardrobe again when it is ready."));
+   }
+   return false;
+  }
+  function loadInitialAvatar(){
+   status="loading";error="";
+   const school=window.SCHOOL?.avatar;
+   pending=fetch(url("manifest.json")).then(r=>{if(!r.ok)throw Error("manifest "+r.status);return r.json();}).then(m=>{
+    clipNames={...clipNames,...m.clips};everyday=school?.everyday||m.everyday||null;unlocks={...(m.unlocks||{}),...(school?.unlocks||{})};
+    register(m);if(school?.replacePresets)presets.clear();if(school)register(school);
+    for(const [k,v] of Object.entries(school?.swatch||{}))if(Array.isArray(v)&&SWATCH[k])SWATCH[k]=v;
+    if(!parts.size||!bodies.size)throw Error("no character parts");
+    let saved=null;try{saved=JSON.parse(localStorage.getItem(KEY));}catch(_){}
+    const st=!saved&&school?.start&&presets.get(school.start),first=normalize(saved||(st?{...st,preset:st.id}:null));if(!saved){first.colors={...(st?.colors||{}),...first.colors};first.colors.hair=first.colors.hair||BLACK_HAIR;}
+    initialProfile=first;return wear(first);
+   }).catch(e=>{status="failed";error=String(e.message||e);console.warn("Avatar fallback:",error);return false;});
+   return pending;
+  }
+  loadInitialAvatar();
  });
 })();
