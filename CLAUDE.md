@@ -35,6 +35,7 @@
 ## 검사
 - 문법: `for f in *.js; do node -e "new Function(require('fs').readFileSync('$f','utf8'))" || echo $f; done` (three.min.js 제외해도 됨), JSON은 파싱.
 - 부팅: `node tests/run.js tests/boot.js /tmp/out` (Playwright, 폴더를 직접 서빙, 데스크톱과 휴대폰 둘 다).
+- 콘텐츠: school.js, content/*.json, campus.json을 고쳤으면 `node tests/run.js tests/loretest.js /tmp/out`도 돌린다. 대사(near)와 이달의 행사(seasons)가 가리키는 건물이 캠퍼스에 있는지 본다. 엔진은 짝 없는 항목을 말없이 빼므로 화면만 봐서는 모른다.
 - 지도 다시 만들기: `python3 tools/fetch_osm.py && python3 tools/build_campus.py` (설정은 `tools/site.json`).
 
 ## 공개 문서와 개발 문서

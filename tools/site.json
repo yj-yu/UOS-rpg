@@ -40,7 +40,7 @@
   ],
   [
    "lab",
-   "연구|실험|온실|집하장|institute|lab"
+   "연구|실험|온실|institute|lab"
   ]
  ],
  "overrides": {
@@ -69,7 +69,14 @@
    "fl": 8
   },
   "재활용품집하장": {
-   "fl": 1
+   "fl": 1,
+   "k": "other"
+  },
+  "전농관": {
+   "en": "Jeonnong Hall"
+  },
+  "법학관": {
+   "en": "Law School"
   },
   "자동화온실": {
    "fl": 1,
