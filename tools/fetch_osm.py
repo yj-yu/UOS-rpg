@@ -3,7 +3,7 @@ python3 tools/fetch_osm.py      → data/raw/osm/t*.osm, data/raw/campus.osm, da
 overpass는 연결이 자주 끊겨서 api.openstreetmap.org를 작은 타일로 나눠 받는다."""
 import urllib.request, time, os, math, json, sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-CFG = json.load(open(os.path.join(ROOT, 'tools', 'site.json')))
+CFG = json.load(open(os.path.join(ROOT, 'tools', 'site.json'), encoding='utf-8'))
 W, S, E, N = CFG['bbox']
 NX, NY = CFG.get('tiles', [3, 3])
 UA = {'User-Agent': 'CampusRPG-builder/0.1 (educational open-source game)'}

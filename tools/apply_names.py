@@ -9,10 +9,10 @@ ll 은 공개 지도와 항공사진을 보고 손으로 잡은 대략의 윤곽
 import json, os, re, math
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 P = os.path.join(ROOT, 'campus.json')
-CFG = json.load(open(os.path.join(ROOT, 'tools', 'site.json')))
+CFG = json.load(open(os.path.join(ROOT, 'tools', 'site.json'), encoding='utf-8'))
 OVO = CFG.get('overrides_osm', {})
 ADD = CFG.get('add_buildings', [])
-D = json.load(open(P))
+D = json.load(open(P, encoding='utf-8'))
 KIND = CFG.get('kinds') or []
 def kind(name, old):
     for k, rx in KIND:
@@ -53,5 +53,5 @@ if ADD:
         for key in ('en', 'd', 'bt', 'rs'):
             if a.get(key): b[key] = a[key]
         D['b'].append(b)
-open(P, 'w').write(json.dumps(D, ensure_ascii=False, separators=(',', ':')))
+open(P, 'w', encoding='utf-8').write(json.dumps(D, ensure_ascii=False, separators=(',', ':')))
 print('overrides_osm applied', n, 'added', len(ADD))

@@ -3,7 +3,7 @@ python3 tools/traffic_loops.py  → 후보 고리를 길이, 캠퍼스 안 비�
 고리의 각 점은 같은 길 다각선 위에 함께 있는 꼭짓점이어야 한다(vehicles.js makeRoute 규칙)."""
 import json, math, heapq, os, sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-D = json.load(open(os.path.join(ROOT, 'campus.json')))
+D = json.load(open(os.path.join(ROOT, 'campus.json'), encoding='utf-8'))
 TYPES = set(sys.argv[1].split(',')) if len(sys.argv) > 1 else {'residential', 'unclassified', 'service'}
 S = [r for r in D['r'] if r['t'] in TYPES and not r.get('tu')]
 cnt = {}
