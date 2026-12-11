@@ -140,7 +140,7 @@ window.SCHOOL = {
   {
    "id": "labs",
    "t": [
-    "연구동 3곳 들여다보기(자동화온실, 건축구조실험동, 스마트연구동)",
+    "연구동 3곳 들여다보기",
     "Peek into 3 research buildings"
    ],
    "kind": "lab",
