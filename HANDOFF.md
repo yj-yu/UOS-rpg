@@ -12,9 +12,9 @@
 ## 파일
 | 파일 | 내용 |
 | --- | --- |
-| `index.html` | 껍데기. 스크립트가 100개 넘으므로 순서는 파일을 직접 본다(three, config, school, i18n, loading, world ... 학교 전용 landmarks, food, npc, 마지막 main). 새 모듈은 `<script>` 한 줄씩 더한다 |
+| `index.html` | 껍데기. 스크립트가 100개 넘으므로 순서는 파일을 직접 본다(three, config, school, i18n, loading ... 학교 전용 landmarks, food, npc, 마지막 main). 새 모듈은 `<script>` 한 줄씩 더한다 |
 | `school-routes.js` | 공용 엔진. 차, 주먹, 수배, 셔틀 코드가 기대하는 고리를 campus.json 길로 채움: `K.walkHeightAt`, `K.roadAt`, `K.createShuttleRoute`. 셔틀 정류장은 `school.js`의 `SCHOOL.shuttle`(east 고리, 7곳). 2026-12-03 엔진 통합 전의 `uos-gta.js` 자리 |
-| `campus-traffic.js` | 시립대 전용. `window.CampusTraffic`(차 순환로 east/west/north/research/clinic/southwest/forecourt, 교차점, 택시 승강장, 세워 둔 차). 순환로는 `python tools/traffic_loops.py`로 campus.json 도로 그래프에서 찾은 것(교차점은 한 도로 위의 공유 꼭짓점이어야 함). 예전 `uos-traffic.js` |
+| `campus-traffic.js` | 시립대 전용. `window.CampusTraffic`(차 순환로 east/west/north/research/clinic/southwest/forecourt, 교차점, 택시 승강장, 세워 둔 차)와 `window.CampusPeople`(보행자 모이는 건물, 없으면 school-routes.js가 대신 채움). 순환로는 `python3 tools/traffic_loops.py`로 campus.json 도로 그래프에서 찾은 것(교차점은 한 도로 위의 공유 꼭짓점이어야 함). 예전 `uos-traffic.js` |
 | `player.js`, `combat.js`, `vehicles.js`, `wanted.js`, `shuttle-job.js`, `fleet-*.js`, `campus-olev-model.js`, `ui.js`, `ui.css` | 공용 엔진(univ-rpg-template). 여기서 고치지 말고 템플릿에서 고쳐 옮긴다. 학교별 차이는 `school.js` 값(시작 위치, 저장 키 `uos.*`, 셔틀)으로만 |
 | `content/vehicles/distance.json` | 차종별 원거리 표시 자료(KAIST와 같음) |
 | `world.js` | `KRPG.buildWorld(D)`: 렌더러, 지형, 바닥 캔버스, 건물(벽 메시 1 + 지붕 메시 1), 나무, 빛, 건물 찾기 격자 |
@@ -33,7 +33,6 @@
 | `tools/site.json` | 학교 설정: 원점(127.0588E, 37.5838N), 범위, 캠퍼스 경계 OSM way 1012785889, 건물 종류 정규식 `kinds`, 이름별 손질 `overrides`(층, 높이, 색, 영어 이름) |
 | `tools/fetch_osm.py`, `tools/build_campus.py` | OSM과 고도 타일 받기, campus.json 만들기 |
 | `tests/run.js`, `tests/boot.js` | Playwright 스모크(데스크톱, 휴대폰 영어판) |
-| `tests/content-refs.test.cjs` | 브라우저 없이 `node tests/content-refs.test.cjs`. 퀘스트, 이달의 행사(seasons), 건물 대사(near), 이야기 길, 역할 길, 학식이 가리키는 이름이 campus.json에 있는지. 엔진은 짝 없는 항목을 조용히 빼므로 콘텐츠를 고치면 돌린다. near와 seasons의 rx는 건물 이름만 본다(하늘못, 운동장 같은 면 이름은 안 맞음) |
 | `tests/gta.js` | 차종 넷, 차 뺏기, 운전해서 움직이는지 |
 
 ## 지도 메모

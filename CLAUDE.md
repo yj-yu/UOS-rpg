@@ -35,7 +35,6 @@
 ## 검사
 - 문법: `for f in *.js; do node -e "new Function(require('fs').readFileSync('$f','utf8'))" || echo $f; done` (three.min.js 제외해도 됨), JSON은 파싱.
 - 부팅: `node tests/run.js tests/boot.js /tmp/out` (Playwright, 폴더를 직접 서빙, 데스크톱과 휴대폰 둘 다).
-- 콘텐츠 이름: `node tests/content-refs.test.cjs` (브라우저 없음). school.js, content/*.json, campus.json을 고쳤으면 돌린다.
 - 지도 다시 만들기: `python3 tools/fetch_osm.py && python3 tools/build_campus.py` (설정은 `tools/site.json`).
 
 ## 공개 문서와 개발 문서

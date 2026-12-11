@@ -12,7 +12,7 @@ from PIL import Image
 import numpy as np
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 RAW = os.path.join(ROOT, 'data', 'raw')
-CFG = json.load(open(os.path.join(ROOT, 'tools', 'site.json'), encoding='utf-8'))
+CFG = json.load(open(os.path.join(ROOT, 'tools', 'site.json')))
 LON0, LAT0 = CFG['origin']; W, S, E, N = CFG['bbox']
 KX = 111320 * math.cos(math.radians(LAT0)); KY = 110574
 def P(lon, lat): return [round((lon - LON0) * KX, 1), round(-(lat - LAT0) * KY, 1)]
